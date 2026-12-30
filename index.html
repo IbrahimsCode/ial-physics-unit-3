@@ -1,0 +1,1033 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive Edexcel IAL Physics Unit 3 WPH13/01 practical revision. Explore eight core practicals, instrument scales, graphs and uncertainties.">
+  <meta name="theme-color" content="#f4f5ef">
+  <title>Practical Physics Lab | Edexcel IAL Unit 3</title>
+  <style>
+:root{color-scheme:light;--bg:#f4f5ef;--paper:#fffefa;--ink:#152622;--muted:#475d56;--line:#d8e1d7;--green:#176348;--green-dark:#123b30;--mint:#dff2e8;--lime:#d5fa80;--night:#102a24;--yellow:#794b0a;--yellow-bg:#fff1d0;--bad:#8c2f24;--bad-bg:#ffe8e2;--radius:18px;font:100%/1.55 "Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column}
+main{flex:1}
+[hidden]{display:none!important}
+h1,h2,h3,h4,p{margin:0}
+h1,h2,h3,h4{line-height:1.13;letter-spacing:-.035em}
+a{color:var(--green)}
+button,input,select,textarea{font:inherit;color:inherit}
+button,select,summary,input[type=range]{cursor:pointer}
+button:disabled{cursor:default}
+:focus-visible{outline:3px solid #2b9670;outline-offset:3px}
+.skip:not(:focus),.sr-only{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+.skip:focus{position:fixed;z-index:5;top:8px;left:8px;background:var(--paper);padding:8px}
+.wrap{width:min(1210px,calc(100% - 60px));margin-inline:auto}
+.site-header{border-bottom:1px solid var(--line);background:var(--paper)}
+.topbar{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:780;color:var(--ink);letter-spacing:-.03em;text-decoration:none;white-space:nowrap}
+.logo{display:flex;align-items:flex-end;justify-content:center;gap:3px;border-radius:8px;width:31px;height:31px;background:var(--green-dark);padding-bottom:7px}
+.logo i{display:block;width:3px;height:6px;border-radius:3px;background:var(--lime)}
+.logo i:nth-child(2){height:11px}.logo i:nth-child(3){height:16px}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:4px}
+nav a{padding:7px 10px;border-radius:8px;font-size:.91rem;text-decoration:none;color:var(--muted);font-weight:650;white-space:nowrap}
+nav a:hover,nav a[aria-current]{color:var(--green-dark);background:var(--mint)}
+.course,.eyebrow{font-weight:780;font-size:.79rem;letter-spacing:.12em;color:var(--green)}
+.course{white-space:nowrap}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;align-items:stretch;min-height:385px;margin-top:25px;border-radius:25px;background:var(--night);color:white;overflow:hidden}
+.hero-copy{padding:39px 0 44px 39px}
+.hero .eyebrow{color:var(--lime)}
+h1{font-size:clamp(2.65rem,6.1vw,5.25rem);letter-spacing:-.082em;font-weight:785}
+.hero h1{margin-top:15px;line-height:.97}
+h1 span{color:var(--green)}
+.hero h1 span{color:var(--lime)}
+.hero-text{color:#d4e9dc;font-size:1.15rem;margin-top:19px;line-height:1.45}
+.hero-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:23px}
+.button{display:inline-flex;align-items:center;justify-content:center;padding:8px 13px;min-height:41px;border-radius:9px;border:1px solid transparent;text-decoration:none;font-weight:700;font-size:.93rem;line-height:1.22;white-space:normal;text-align:center}
+.button:disabled{opacity:.48}
+.button:hover:not(:disabled){filter:brightness(.94)}
+.lime{background:var(--lime);color:#1d3115}
+.ghost{color:white;border-color:#668c79;background:#1b372c}
+.primary{background:var(--green);color:white}
+.secondary{border-color:#b9cfc2;background:var(--paper);color:var(--green-dark)}
+.hero-art{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;padding:23px 27px 30px}
+.hero-art canvas{width:100%;height:310px}
+.hero-caption{position:absolute;bottom:20px;right:30px;color:#c5e6d4;font-weight:700;letter-spacing:.13em;font-size:.76rem}
+.hero-caption span{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--lime);margin-right:7px}
+.hero-caption b{margin-left:12px;color:var(--lime);letter-spacing:.03em}
+.paper-strip{margin-top:12px;display:grid;grid-template-columns:repeat(4,1fr);background:var(--paper);border:1px solid var(--line);border-radius:14px}
+.paper-strip div{padding:12px 15px}
+.paper-strip div+div{border-left:1px solid var(--line)}
+.paper-strip b,.paper-strip span{display:block}.paper-strip b{font-size:1.1rem}.paper-strip span{font-size:.88rem;color:var(--muted)}
+.section-heading{margin-top:27px;margin-bottom:12px}
+.section-heading h2{font-size:1.9rem;margin-top:4px}.section-heading p:not(.eyebrow){margin-top:5px;color:var(--muted)}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);min-width:0}
+.module-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.module{display:block;padding:13px;text-decoration:none;color:var(--ink)}.module:hover{border-color:#5b9e81;background:#fcfffa}
+.module-icon{display:inline-grid;place-items:center;min-width:39px;height:33px;padding-inline:4px;margin-bottom:10px;border-radius:7px;background:var(--mint);color:var(--green-dark);font-weight:800}
+.module h3{font-size:1rem}.module p{font-size:.9rem;color:var(--muted);margin-top:4px}
+.page-heading{padding:34px 0 21px}.page-heading h1{margin:5px 0 7px;font-size:clamp(2.45rem,5.5vw,4.55rem)}.page-heading p:not(.eyebrow){color:var(--muted);font-size:1.08rem;max-width:75ch}
+.skill-map,.split,.two-col,.graph-layout,.exam-layout{display:grid;gap:13px;align-items:start}
+.skill-map{grid-template-columns:repeat(3,1fr)}
+.skill-map article,.pad{padding:17px}
+.skill-map h3,.pad h2{font-size:1.4rem}.pad h3{font-size:1.13rem}
+.skill-map details:first-of-type{margin-top:10px}
+details summary{cursor:pointer;font-weight:720}
+details p{color:var(--muted);margin-top:6px}
+details+details{margin-top:7px}
+.resource{margin-top:16px;padding:13px 16px}
+.resource li{margin-block:7px}
+.resource #references{margin-top:9px}.resource #references p{margin-top:4px}
+.footer{margin-top:34px;border-top:1px solid var(--line)}.footer-inner{display:flex;gap:10px;justify-content:space-between;align-items:center;min-height:58px;font-size:.87rem;color:var(--muted)}
+.split{grid-template-columns:minmax(205px,.62fr) minmax(0,2fr)}
+.sidebar{padding:14px}.sidebar h2{font-size:1.18rem;margin-bottom:10px}.side-items{display:grid;gap:4px}
+.side-button{display:flex;align-items:center;gap:8px;width:100%;text-align:left;border:1px solid transparent;background:transparent;border-radius:8px;padding:7px;font-size:.91rem;line-height:1.25;font-weight:650}
+.side-button:hover,.side-button[aria-pressed=true]{background:var(--mint);border-color:#c1ded0;color:var(--green-dark)}
+.side-button .badge{background:#ecf1e8;color:#39584d;border-radius:5px;min-width:31px;text-align:center;padding:3px;font-size:.74rem;flex:none}
+.side-button[aria-pressed=true] .badge{background:#bfe4d1}
+.lab-header{padding:16px;display:flex;gap:14px;align-items:center;justify-content:space-between}
+.lab-header h2{margin-top:5px;font-size:clamp(1.45rem,3vw,2.2rem)}
+.lab-header p:not(.eyebrow){color:var(--muted);margin-top:5px}
+.lab-header .button{flex:none}
+.formula,.equation{font-family:Cambria,Georgia,serif;font-size:1.27rem;font-weight:700;color:var(--green-dark)}
+.apparatus,.dial{overflow:hidden;margin-block:12px}
+.apparatus{display:grid;grid-template-columns:1.35fr 1fr;background:var(--night);color:#e8f7eb;gap:12px;padding:12px 14px;border-radius:var(--radius)}
+.apparatus canvas{width:100%;height:208px}
+.apparatus .notes{align-self:center}
+.apparatus .eyebrow,.apparatus .formula,.dial .eyebrow{color:var(--lime)}
+.apparatus p+p{margin-top:6px}
+.two-col{grid-template-columns:repeat(2,minmax(0,1fr))}
+.callout{padding:10px 12px;border-radius:8px;background:var(--mint);margin-top:11px;color:var(--green-dark)}
+.caution{background:var(--yellow-bg);color:var(--yellow)}
+.muted{color:var(--muted)}
+.stack>*+*{margin-top:11px}
+.steps{padding-left:22px;margin:7px 0 0}.steps li{padding-left:3px;margin-bottom:8px}
+.dial{padding:13px 15px;border-radius:var(--radius);background:var(--night);color:#e6f5e9}
+.dial canvas{width:100%;height:205px;margin:4px 0}
+.dial .controls{align-items:center}.dial input[type=range]{accent-color:var(--lime);width:clamp(120px,42%,320px)}
+.controls,.inline-form,.quiz-actions,.tabs{display:flex;gap:8px;align-items:end;flex-wrap:wrap}
+.controls label,.inline-form label,.field{font-weight:660;font-size:.92rem}
+.controls label>span,.inline-form label>span,.field>span{display:block;margin-bottom:4px}
+select,input[type=number],input[type=text],textarea{background:var(--paper);border:1px solid #aebfb5;border-radius:8px;padding:7px 9px;min-height:40px;max-width:100%}
+input[type=number]{width:126px}
+input[type=range]{accent-color:var(--green)}
+.dial .button{background:#244839;color:#ebffe8;border-color:#6b9380}
+.feedback{margin-top:9px;padding:8px 10px;border-radius:7px;background:var(--mint);color:var(--green-dark)}
+.feedback:empty{display:none}
+.feedback.wrong{background:var(--bad-bg);color:var(--bad)}
+.inline-form{margin-top:9px}
+.graph-layout{grid-template-columns:minmax(0,1.85fr) minmax(235px,1fr);margin-top:12px}
+.graph-card{padding:12px}
+.graph-card canvas{display:block;width:100%;height:380px;touch-action:manipulation}
+.graph-info{align-items:stretch}
+.graph-info>div{min-width:0}
+.graph-control label{display:grid;gap:3px}
+.graph-control input[type=range]{width:140px}
+.graph-controls-bottom{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:8px}
+.mapping{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:8px 0}
+.mapping div{background:var(--mint);border-radius:7px;padding:6px}
+table{border-collapse:collapse;width:100%;font-size:.92rem;font-variant-numeric:tabular-nums;text-align:left}
+th,td{padding:5px 7px;border-bottom:1px solid var(--line)}
+th{font-weight:730;background:#eff4eb}
+td button{padding:4px 6px;background:transparent;color:var(--green-dark);border:1px solid #a8c5b4;border-radius:5px}
+tr.plot-target td{background:#e2f6e9}
+.scroll-table{overflow:auto}
+.axis-controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.range-input{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.value-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+.value-grid div{background:var(--mint);padding:9px;border-radius:8px}
+.value-grid strong{display:block;font-size:1.36rem;overflow-wrap:anywhere}
+.value-grid span{display:block;font-size:.83rem}
+.unc-plot{width:100%;height:156px}
+.exam-layout{grid-template-columns:1.65fr 1fr}
+.quiz-top{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-weight:700;font-size:.9rem}
+progress{width:100%;accent-color:var(--green);margin:8px 0 13px}
+.answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:12px 0}
+.answer{padding:7px 9px;min-height:43px;border:1px solid var(--line);border-radius:7px;text-align:left;background:var(--bg)}
+.answer:hover:enabled{background:var(--mint);border-color:#9fc2ae}
+.answer.correct{background:var(--mint);border-color:#8bbba2}
+.answer.incorrect{background:var(--bad-bg);border-color:#d4a292}
+.tabs{margin-bottom:10px}
+.tabs button[aria-pressed=true]{background:var(--mint);border-color:#85ac99}
+.written-box{width:100%;min-height:110px;resize:vertical;margin-top:8px}
+@media(max-width:960px){.wrap{width:calc(100% - 36px)}.course{display:none}.module-grid{grid-template-columns:repeat(3,1fr)}.hero-copy{padding-left:26px}.hero-art{padding-right:13px}.desktop{display:none}}
+@media(max-width:750px){.topbar{display:block;padding-block:8px}.topbar nav{margin-top:6px}.wrap{width:calc(100% - 26px)}.hero{margin-top:13px;min-height:0}.hero-copy{padding:25px 0 25px 16px}.hero-art{padding:10px}.hero-art canvas{height:250px}.hero-caption{right:12px;bottom:9px}.skill-map{grid-template-columns:1fr}.graph-layout,.exam-layout{grid-template-columns:1fr}.split{grid-template-columns:1fr}.side-items{grid-template-columns:repeat(3,minmax(0,1fr))}.footer-inner{flex-wrap:wrap;padding-block:10px}}
+@media(max-width:510px){nav a{padding:5px 6px;font-size:.82rem}.hero{grid-template-columns:1fr}.hero-copy{padding:22px 14px 10px}.hero-art{min-height:180px;padding:6px 12px 20px}.hero-art canvas{height:160px}.hero-caption{font-size:.65rem}.paper-strip{grid-template-columns:repeat(2,1fr)}.paper-strip div{padding:8px}.paper-strip div:nth-child(3){border-left:0}.paper-strip div:nth-child(n+3){border-top:1px solid var(--line)}.module-grid,.side-items{grid-template-columns:repeat(2,minmax(0,1fr))}.lab-header,.apparatus{display:block}.lab-header .button{margin-top:8px}.apparatus canvas{height:175px}.two-col{grid-template-columns:1fr}.answers{grid-template-columns:1fr}.graph-card canvas{height:300px}.value-grid{gap:4px}.value-grid div{padding:5px}.value-grid strong{font-size:1rem}.pad{padding:12px}}
+</style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a class="brand" href="#overview"><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span>Practical Physics Lab</a>
+      <nav aria-label="Modules">
+        <a href="#practicals">Practicals</a><a href="#instruments">Instruments</a><a href="#graphs">Graphs</a><a href="#uncertainty">Uncertainty</a><a href="#practice">Exam practice</a>
+      </nav>
+      <span class="course">WPH13/01</span>
+    </div>
+  </header>
+  <main id="main" class="wrap" tabindex="-1">
+    <section class="page" id="overview" aria-labelledby="home-title">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">EDEXCEL IAL PHYSICS · UNIT 3</p>
+          <h1 id="home-title">The practical<br>physics lab<span>.</span></h1>
+          <p class="hero-text">Read the instruments. Plan the experiments.<br class="desktop"> Turn measurement into evidence.</p>
+          <div class="hero-actions"><a class="button lime" href="#practicals">Explore the practicals</a><a class="button ghost" href="#practice">Try exam practice</a></div>
+        </div>
+        <div class="hero-art"><canvas id="hero-plot" role="img" aria-label="Example graph of displacement h against time squared. A large gradient triangle shows the rise and run of the fitted line."></canvas><p class="hero-caption"><span></span> FREE FALL <b>h = ½gt²</b></p></div>
+      </div>
+      <div class="paper-strip" aria-label="Paper details">
+        <div><b>1 h 20 min</b><span>Written paper</span></div><div><b>50 marks</b><span>All questions compulsory</span></div><div><b>20+ marks</b><span>Level 2 maths or above</span></div><div><b>Units 1 &amp; 2</b><span>Familiar and unfamiliar contexts</span></div>
+      </div>
+      <div class="section-heading"><p class="eyebrow">REVISION MODULES</p><h2>Build your practical skills</h2></div>
+      <div class="module-grid">
+        <a class="panel module" href="#practicals"><span class="module-icon">CP</span><h3>Core practicals</h3><p>All eight setups, from free fall to internal resistance.</p></a>
+        <a class="panel module" href="#instruments"><span class="module-icon">mm</span><h3>Instrument bench</h3><p>Read a vernier, a micrometer, an oscilloscope and more.</p></a>
+        <a class="panel module" href="#graphs"><span class="module-icon">Δy</span><h3>Graph studio</h3><p>Linearise relationships, plot crosses and measure gradients.</p></a>
+        <a class="panel module" href="#uncertainty"><span class="module-icon">±</span><h3>Uncertainty workbench</h3><p>Compare half-resolution, half-range and percentage methods.</p></a>
+        <a class="panel module" href="#practice"><span class="module-icon">✓</span><h3>Exam practice</h3><p>Work through original questions and written methods.</p></a>
+      </div>
+      <div class="section-heading"><p class="eyebrow">SYLLABUS MAP</p><h2>What WPH13 assesses</h2><p>Use the practicals to build techniques you can apply to a new setup in the exam.</p></div>
+      <div id="skill-map" class="skill-map"></div>
+      <details class="panel resource"><summary>Pearson specification, practical guides and examiner reports</summary><div id="references"></div></details>
+    </section>
+    <section class="page" id="practicals" aria-labelledby="practical-title" hidden>
+      <div class="page-heading"><p class="eyebrow">UNITS 1 AND 2 · CORE PRACTICALS 1–8</p><h1 id="practical-title">Core practicals<span>.</span></h1><p>Use the setup, measurements and graph to explain each investigation from start to finish.</p></div>
+      <div class="split"><aside class="panel sidebar"><h2>Choose a practical</h2><div id="experiment-list" class="side-items"></div></aside><div id="experiment-view"></div></div>
+    </section>
+    <section class="page" id="instruments" aria-labelledby="instrument-title" hidden>
+      <div class="page-heading"><p class="eyebrow">MEASUREMENTS · SPECIFICATION 3.3–3.4</p><h1 id="instrument-title">Instrument bench<span>.</span></h1><p>Read the scale or signal yourself, then check how the instrument turns it into a measurement.</p></div>
+      <div class="split"><aside class="panel sidebar"><h2>Choose an instrument</h2><div id="instrument-list" class="side-items"></div></aside><div id="instrument-view"></div></div>
+    </section>
+    <section class="page" id="graphs" aria-labelledby="graphs-title" hidden>
+      <div class="page-heading"><p class="eyebrow">PROCESSING RESULTS · SPECIFICATION 3.5</p><h1 id="graphs-title">Graph studio<span>.</span></h1><p>Match a physical equation to <strong>y = mx + c</strong>, plot the transformed data and use the fit to find a constant.</p></div>
+      <div id="graph-view"></div>
+    </section>
+    <section class="page" id="uncertainty" aria-labelledby="uncertainty-title" hidden>
+      <div class="page-heading"><p class="eyebrow">PROCESSING RESULTS · APPENDIX 10</p><h1 id="uncertainty-title">Uncertainty workbench<span>.</span></h1><p>Work from readings to a measurement interval, a fractional uncertainty and a percentage.</p></div>
+      <div id="uncertainty-view"></div>
+    </section>
+    <section class="page" id="practice" aria-labelledby="practice-title" hidden>
+      <div class="page-heading"><p class="eyebrow">WPH13/01 · EXAM PRACTICE</p><h1 id="practice-title">Put it into practice<span>.</span></h1><p>Answer original questions with feedback, then apply the same ideas to written investigations.</p></div>
+      <div id="practice-view"></div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><b>Practical Physics Lab</b><span>Independent classroom resource · Edexcel IAL Physics WPH13/01</span><a href="#overview">Syllabus map and sources</a></div></footer>
+<script>
+'use strict';
+
+const sources = [
+  ['Pearson IAL Physics specification, Issue 3', 'Unit 3 §§3.1–3.5, Units 1–2, Appendices 6 and 10', 'https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Physics/2018/Specification%20and%20Sample%20Assessment/9781446957783_IAL_Physics_Iss3.pdf'],
+  ['Pearson student practical guide', 'Practical skills, measurement terminology and core practical examples', 'https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Physics/2018/TeachingandLearningMaterials/student-practical-guide.pdf'],
+  ['Pearson teacher practical guide', 'Alternative methods, apparatus choices and teaching notes', 'https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Physics/2018/TeachingandLearningMaterials/teacher-practical-guide.pdf'],
+  ['WPH13 examiner report · October 2025', 'Scale choice, plotting precision, significant figures and instrument uncertainty', 'https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Physics/2018/Exam-materials/wph13-01-pef-20260122.pdf'],
+  ['WPH13 examiner report · October 2023', 'Instrument selection, repeated readings and uncertainty', 'https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Physics/2018/Exam-materials/wph13-01-pef-20240118.pdf'],
+  ['WPH13 examiner report · June 2019', 'Transfer of skills to unfamiliar contexts', 'https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Physics/2018/Exam-materials/WPH13_01_pef_20190815.pdf']
+];
+
+const experiments = [
+  {
+    name:'Free-fall acceleration', topic:'Mechanics', point:11, graph:'fall', formula:'h = ½gt²', setup:'Electromagnet and steel ball, electronic timer, impact switch, metre rule, clamp stand and catch tray.',
+    variables:'Change the drop height h. Measure the release-to-impact time t. Use the same ball and release mechanism, and keep the impact sensor directly below.',
+    method:[
+      'Position the ball above the impact switch. Measure h vertically from the bottom of the ball at release to the surface it first contacts. Use a set square or pointer to transfer the heights to the rule.',
+      'Switch off the electromagnet without pushing the ball. Start the timer on release and stop it at impact. Repeat at each height and calculate the mean time.',
+      'Take at least five well-spaced heights within the usable stand range. Plot h against mean t squared. Twice the gradient gives g.',
+      'An alternative uses a falling card and a light gate. Measure card length ℓ and its interruption time Δt to get speed v = ℓ/Δt. Use the effective measurement position for the height. Plot v² against h and divide the slope by two.'
+    ],
+    quality:'Use electronic timing to avoid reaction time. Check for release or trigger delay and a height datum error. A consistent offset in height can shift the intercept. Use a compact, dense ball to reduce the effect of drag.',
+    safety:'Secure the stand and place a catch tray below the sensor. Keep hands and feet clear of the drop path.',
+    transfer:'A light gate measures a short interval. Dividing a measured card length by the blocking time estimates speed during that interval.'
+  },
+  {
+    name:'Viscosity by falling spheres', topic:'Materials', point:26, graph:'viscosity', formula:'η = 2gr²(ρₛ − ρₗ)/(9vₜ)', setup:'Wide transparent tube of viscous liquid, small dense spheres, micrometer, balance, marker bands, metre rule, thermometer and stopwatch or video.',
+    variables:'Time the sphere over a measured distance after terminal speed is reached. For a graph, change sphere radius using spheres of the same material. Keep liquid temperature and density constant.',
+    method:[
+      'Measure the sphere diameter in several orientations and halve the mean. Determine the sphere and liquid densities or use supplied values. Record the liquid temperature.',
+      'Release the sphere gently near the centre of the tube. Put both timing marks well below the surface and away from the bottom. Compare speeds over adjacent equal intervals to check the plateau.',
+      'Time the centre of the sphere across the marks, repeat, and calculate vₜ = distance/mean time. Balance weight with upthrust and viscous drag to obtain η.',
+      'With several radii, plot vₜ against r². The gradient is 2g(ρₛ − ρₗ)/(9η), provided the Stokes model remains applicable.'
+    ],
+    quality:'Use small spheres and low speeds for laminar flow. A wide tube reduces wall effects. Use a longer timing interval within the terminal-speed region, and keep liquid temperature stable.',
+    safety:'Clamp the tube vertically, use a spill tray, and wipe spills promptly to prevent slipping.',
+    transfer:'A larger timing distance lowers the relative effect of an approximately fixed timing uncertainty, provided the speed is steady throughout.'
+  },
+  {
+    name:'Young modulus of a wire', topic:'Materials', point:31, graph:'young', formula:'E = FL₀/(AΔL)', setup:'Long thin wire, secure clamp, pulley or vertical support, slotted masses, pointer or travelling scale, metre rule and micrometer.',
+    variables:'Vary tensile force F = mg. Measure extension ΔL from the same initial datum. Keep the material, original gauge length L₀, cross-section and temperature fixed.',
+    method:[
+      'Apply a small preload to straighten the wire and define the starting reading. Measure the original gauge length between the clamp and the reference mark.',
+      'Check micrometer zero. Measure diameter at several points and orientations, then calculate A = πd²/4 from the mean diameter.',
+      'Add masses in steps. Allow motion to stop and record the extension at each load. Remove masses in steps to check whether the wire returns to its starting length.',
+      'Use the linear region. Plot F against ΔL with both quantities measured relative to the preloaded state. E = gradient × L₀/A. With stress on y and strain on x, gradient = E directly.'
+    ],
+    quality:'A longer wire gives larger extensions at the same stress. Use a pointer and close scale to reduce parallax. Use the linear region below the limit of proportionality and investigate residual extension on unloading.',
+    safety:'Wear eye protection, secure the clamps and pulley, and use a tray beneath the masses. Keep out of the possible recoil path.',
+    transfer:'A small systematic error in diameter affects cross-sectional area strongly because A is proportional to d².'
+  },
+  {
+    name:'Speed of sound in air', topic:'Waves', point:38, graph:'sound', formula:'v = fλ', setup:'Signal generator, loudspeaker, microphone, dual-trace oscilloscope and metre rule or tape.',
+    variables:'For a fixed frequency f, move the microphone along the loudspeaker axis and record successive equal-phase positions. Keep the reference signal, height, surroundings and temperature as steady as possible.',
+    method:[
+      'Drive the loudspeaker with a sine wave. Connect the generator reference to oscilloscope channel 1 and the microphone signal to channel 2. Trigger on the reference and show both traces.',
+      'Keep the speaker fixed. Move the microphone along a straight line and locate a position where the two traces are in phase. They can have different amplitudes.',
+      'Move farther away to successive positions where the traces are again in phase. Count complete phase cycles, measure the total separation and divide by the number of intervals to obtain λ.',
+      'Alternatively plot position against in-phase interval number. Gradient = λ, so multiply by f for the speed. Read f from the generator or find it from the scope period using f = 1/T.'
+    ],
+    quality:'Average across several wavelengths to reduce the effect of judging phase and position. Minimise reflections by placing the setup away from walls. Record air temperature when comparing with a reference.',
+    safety:'Keep sound levels comfortable and clear leads from walkways.',
+    transfer:'Two adjacent in-phase positions differ by one wavelength. A neighbouring antiphase position is half a wavelength away.'
+  },
+  {
+    name:'Vibrating string', topic:'Waves', point:43, graph:'string', formula:'f = (1/2L)√(T/μ)', setup:'Signal generator, vibration driver, string, bridge/pulley, masses, ruler and balance.',
+    variables:'Measure fundamental resonant frequency while changing one of vibrating length L, tension T or linear mass density μ. Hold the other two fixed each time.',
+    method:[
+      'Clamp the driver and form a string span with two approximate nodes at its boundaries. Use a hanging mass over a smooth pulley so that T ≈ mg. Measure L between nodes.',
+      'Measure the mass and length of a sufficiently long sample to calculate μ = mass/length. Set a modest drive amplitude and sweep frequency until one clear loop with maximum amplitude appears.',
+      'Repeat the resonance search at each setting and approach from both directions. Keep to the same mode. Use clean variation of L, T or μ without changing the other two.',
+      'For the fundamental, plot f against 1/L, √T or 1/√μ for the corresponding test. For mode number n, f = n√(T/μ)/(2L). A plot through the origin supports each proportionality.'
+    ],
+    quality:'Measure the vibrating span, excluding inactive sections. Check the pulley turns freely. Avoid changing the tension inadvertently when altering the length.',
+    safety:'Secure the driver, pulley and stand. Protect feet from falling masses and keep clear of a tensioned wire.',
+    transfer:'Adjacent nodes are λ/2 apart. Three loops across length L imply λ = 2L/3.'
+  },
+  {
+    name:'Laser wavelength by diffraction', topic:'Waves', point:52, graph:'laser', formula:'nλ = d sin θ', setup:'School-approved low-power laser, transmission grating, grating holder, screen and metre rule or tape.',
+    variables:'Measure the displacement xₙ at several diffraction orders n and the perpendicular screen separation D. Keep the grating, light source and geometry fixed.',
+    method:[
+      'With teacher supervision, align the beam close to perpendicular to the grating and the screen. Measure D from grating to screen and mark the central maximum.',
+      'Mark corresponding positive and negative orders on the screen. Half the separation of a matched pair gives xₙ. Count from the central maximum, which is order zero.',
+      'Convert ruling density to lines per metre, then use d = 1/(lines per metre). Calculate θ = arctan(xₙ/D) and then sin θ.',
+      'Calculate λ = d sin θ/n for nonzero orders. Or plot sin θ against n, whose gradient is λ/d. Use exact trigonometry unless the question justifies the small-angle approximation.'
+    ],
+    quality:'Use symmetric readings and clearly resolved orders. Increasing screen distance can improve positional resolution if the spots remain visible. Check normal incidence and check for nearby reflections.',
+    safety:'Follow school laser procedures. Keep the beam below eye level, terminate it at the screen or beam stop, remove reflective objects and never look into the beam or its reflection.',
+    transfer:'500 lines per mm means 5.00 × 10⁵ lines per m, so the line spacing is 2.00 × 10⁻⁶ m.'
+  },
+  {
+    name:'Resistivity of a wire', topic:'Electricity', point:72, graph:'resistivity', formula:'R = ρL/A', setup:'Uniform resistance wire, low-voltage supply, switch, current-limiting resistor, ammeter, voltmeter, movable contacts, metre rule and micrometer.',
+    variables:'Vary the length L between the sensing contacts. Measure voltage V across that length and current I through it. Keep material, diameter and temperature fixed.',
+    method:[
+      'Set up the ammeter in series and the voltmeter across the selected length of wire. Place the wire straight along a ruler and measure the distance between the contacts.',
+      'Check micrometer zero and measure the diameter at several positions and orientations. Calculate A = πd²/4.',
+      'For several well-spaced lengths, briefly close the switch and record V and I after the readings settle. Open the switch between readings and take repeats when useful.',
+      'Calculate R = V/I for each length. Plot R against L and multiply the gradient by A to obtain ρ. A positive intercept can indicate a constant extra resistance.'
+    ],
+    quality:'Limit current and let the wire cool between readings. Check contact spacing and contact quality, and use a wide length range to make the slope less sensitive to reading error.',
+    safety:'Use a low-voltage, current-limited supply. Switch off when changing the setup and avoid touching a heated wire.',
+    transfer:'A higher-resolution voltmeter can help when small voltage drops dominate the uncertainty, while a longer wire can increase the measurable voltage drop.'
+  },
+  {
+    name:'EMF and internal resistance', topic:'Electricity', point:78, graph:'cell', formula:'V = ε − Ir', setup:'Cell, switch, variable resistor or resistance box, protective series resistor, ammeter and high-resistance voltmeter.',
+    variables:'Vary the external load to change current I. Measure current in series and terminal potential difference V directly across the cell. Keep the same cell and take readings promptly.',
+    method:[
+      'Place the ammeter and adjustable load in series with the cell. Connect a voltmeter in parallel across the cell. Begin at high external resistance.',
+      'Briefly close the switch for each load setting and record I and V as a pair. Open between readings. Sample a useful range without drawing excessive current.',
+      'Plot V vertically against I horizontally. The intercept at I = 0 estimates ε and the negative gradient gives r. If your plotting scale starts above zero current, the left edge is not the y-intercept.',
+      'A high-resistance voltmeter with the load disconnected gives an approximate independent check of ε.'
+    ],
+    quality:'Heating and discharge can change the cell during the run. Use short readings, keep the current reasonable, and check repeated settings for drift.',
+    safety:'Never short-circuit the cell. Limit current, disconnect promptly if anything heats up, and use the load within its rating.',
+    transfer:'The internal voltage drop Ir increases with current, so terminal potential difference falls while the cell supplies a larger current.'
+  }
+];
+
+const instruments = [
+  {id:'vernier',name:'Vernier calipers',group:'Length',unit:'mm',dp:1,min:0,max:40,step:.1,value:12.7,res:'0.1 mm on this model. Read the printed least count on real instruments.',use:'Choose external jaws, internal jaws, or the depth rod. Clean and close the jaws to check zero. Hold them square to the surface with gentle contact.',read:'Read the last whole main-scale millimetre to the left of the vernier zero. Add 0.1 mm for each vernier division up to the line that coincides.',pitfall:'Read the coinciding vernier line even when another main-scale mark looks close to the vernier zero. Subtract the signed zero reading.'},
+  {id:'micro',name:'Micrometer screw gauge',group:'Length',unit:'mm',dp:2,min:0,max:25,step:.01,value:5.78,res:'0.01 mm on this model. A typical instrument covers 0–25 mm.',use:'Check zero with clean faces. Put the wire between anvil and spindle, use the ratchet for consistent force, and measure at different positions and orientations.',read:'Read the last visible sleeve mark, including any 0.5 mm mark. Add 0.01 mm per thimble division at the datum line.',pitfall:'For a closed reading of +0.03 mm, subtract 0.03 mm. For a closed reading of −0.03 mm, add 0.03 mm.'},
+  {id:'ruler',name:'Metre rule',group:'Length',unit:'mm',dp:0,min:20,max:100,step:1,value:67,res:'1 mm graduations on this model. Typical range 0–1000 mm.',use:'Put the rule close to and parallel with the length. Use a pointer or set square to transfer endpoints, and view the scale straight on.',read:'Read both endpoint coordinates if neither is fixed at zero. The simulated left endpoint is 20 mm. Subtract it from the right endpoint.',pitfall:'A worn edge is a poor zero. For two independently read 1 mm graduations, the worst-case uncertainty in their difference is ±1 mm (±0.5 mm at each end).'},
+  {id:'protractor',name:'Protractor',group:'Angle',unit:'°',dp:0,min:0,max:90,step:1,value:37,res:'1° per graduation on this model.',use:'Centre it at the point of incidence. Align its baseline with the normal, and use the scale that starts at 0° on that baseline.',read:'Read the angle between the normal and the ray. Look directly down at the drawing.',pitfall:'Measuring from the surface gives the complementary angle. Mark two widely separated points on the ray for a clearer line.'},
+  {id:'scope',name:'Oscilloscope',group:'Waves',unit:'ms',dp:1,min:1,max:10,step:.5,value:4,res:'This display uses 0.5 ms per horizontal division; interpolation depends on trace thickness.',use:'Choose the timebase and volts per division. Trigger on a clean reference channel and adjust both traces into view.',read:'Count divisions between two equivalent points. Multiply by 0.5 ms/div. For f, convert the period to seconds before taking the reciprocal.',pitfall:'Crest to the next trough is half a period. For voltage, peak-to-peak is twice the amplitude of a centred sine wave.'},
+  {id:'gate',name:'Light gate and timer',group:'Timing',unit:'m/s',dp:2,min:10,max:100,step:1,value:25,res:'A timer can show milliseconds. Check its displayed resolution and operating mode.',use:'Align the card to pass squarely through the beam. Measure its length along the direction of motion. Start and stop timing at entry and exit.',read:'The simulation displays the blocked time in ms for a 50.0 mm card. Divide card length in metres by blocked time in seconds.',pitfall:'Blocking time is distinct from the time between two gates. When the object accelerates, the result estimates speed during the short interruption.'},
+  {id:'stopwatch',name:'Digital stopwatch',group:'Timing',unit:'s',dp:2,min:1,max:60,step:.01,value:12.43,res:'Display increments of 0.01 s here. Human reaction can dominate actual uncertainty.',use:'Reset the display, define exactly when to start and stop, and repeat. For periodic motion, time several complete cycles and divide by the number counted.',read:'Read the display to its shown decimal places.',pitfall:'Do not confuse display resolution with timing quality. Use electronic triggering when measuring very short events.'},
+  {id:'voltmeter',name:'Voltmeter',group:'Electricity',unit:'V',dp:2,min:0,max:6,step:.01,value:1.48,res:'Display increments of 0.01 V on this range.',use:'Set to DC volts for a cell circuit and connect across the component in parallel. Select a range that covers the expected voltage and verify the terminals.',read:'Read the value with its sign and units. Change range only when necessary and record the new resolution.',pitfall:'A voltmeter should have high resistance so it draws little current. A negative reading may simply reflect reversed leads.'},
+  {id:'ammeter',name:'Ammeter',group:'Electricity',unit:'A',dp:3,min:0,max:1,step:.001,value:.218,res:'Display increments of 0.001 A on this range.',use:'Open the circuit to insert the ammeter in series. Check the current socket and begin on a suitable high range. Select a finer range within safe limits.',read:'Read the current and the displayed unit. Convert mA to A before calculations in SI.',pitfall:'Do not connect an ammeter directly across a cell. It has low internal resistance and may short the supply.'},
+  {id:'balance',name:'Electronic balance',group:'Materials',unit:'g',dp:2,min:0,max:200,step:.01,value:28.36,res:'Display increments of 0.01 g on this model.',use:'Place on a level bench. Zero the empty pan, or tare the container before adding the sample. Avoid draughts and wait for a stable reading.',read:'Record the mass as displayed. Divide grams by 1000 to get kilograms.',pitfall:'For linear density of a string, weigh a long sample to reduce relative uncertainty and measure that same sample’s length.'},
+  {id:'force',name:'Newton meter',group:'Mechanics',unit:'N',dp:1,min:0,max:10,step:.1,value:3.8,res:'0.1 N per graduation on this model.',use:'Check zero while held in the measuring orientation. Align the instrument with the force, then allow oscillations to settle.',read:'Read the pointer at eye level. Use the printed units and avoid overloading the spring.',pitfall:'A tilted force meter measures the tension along its own axis. An offset produces a systematic error unless corrected.'},
+  {id:'thermometer',name:'Temperature probe',group:'Materials',unit:'°C',dp:1,min:0,max:70,step:.1,value:22.6,res:'Display increments of 0.1 °C on this model.',use:'Immerse the sensing tip appropriately and keep it clear of the container walls. Wait for equilibrium. Stir gently if appropriate.',read:'Record the stable reading with the unit. At a given Celsius reading T, the kelvin value is T + 273.15.',pitfall:'The tube wall may be cooler than the liquid. Compare viscosity trials at the same liquid temperature.'},
+  {id:'cylinder',name:'Measuring cylinder',group:'Materials',unit:'mL',dp:0,min:10,max:100,step:1,value:64,res:'1 mL per graduation on this model.',use:'Set it on a flat surface and view the meniscus at eye height. For a transparent liquid with a concave meniscus, read its lowest point.',read:'Read the bottom of the curve against the scale. For displacement, final volume minus initial volume gives the submerged volume.',pitfall:'Use a suitable cylinder range. Avoid trapped air bubbles when measuring displacement.'}
+];
+
+const graphCases = {
+  fall: {name:'Free fall · h against t²', raw:'t / s', y:'h / m', good:'square', x:'t² / s²', map:'h = (g/2)t²', slope:'m = g/2', intercept:'c = 0 in the ideal model', result:'g = 2m', unit:'m s⁻²', convert:m=>2*m, data:[[.202,.20],[.286,.40],[.350,.60],[.402,.80],[.452,1.00],[.494,1.20]]},
+  viscosity: {name:'Falling sphere · vₜ against r²', raw:'r / mm', y:'vₜ / m s⁻¹', good:'square', x:'r² / mm²', map:'vₜ = [2g(ρₛ − ρₗ)/(9η)]r²', slope:'For x in mm², m = [2g(ρₛ − ρₗ)/(9η)] × 10⁻⁶', intercept:'c = 0 in the ideal model', result:'η = 2g(ρₛ − ρₗ) × 10⁻⁶/(9m), with ρₛ = 7800 and ρₗ = 1260 kg m⁻³', unit:'Pa s', convert:m=>2*9.81*6540e-6/(9*m), data:[[1,.011],[1.25,.017],[1.5,.025],[1.75,.034],[2,.043],[2.25,.056]]},
+  young: {name:'Young modulus · F against ΔL', raw:'ΔL / mm', y:'F / N', good:'identity', x:'ΔL / mm', map:'F = (EA/L₀)ΔL', slope:'For x in mm, m = (EA/L₀) × 10⁻³', intercept:'c ≈ 0 if the load and extension datums are consistent', result:'E = 1000mL₀/A, with L₀ = 2.00 m and d = 0.400 mm', unit:'Pa', convert:m=>1000*m*2/(Math.PI*(.0004**2)/4), data:[[.08,1],[.16,2],[.239,3],[.32,4],[.398,5],[.478,6]]},
+  sound: {name:'Sound · position against interval number', raw:'Interval number', y:'Position / m', good:'identity', x:'Interval number', map:'xₖ = λk + x₀', slope:'m = λ', intercept:'c = first in-phase position x₀', result:'v = fm, with f = 1.00 kHz', unit:'m s⁻¹', convert:m=>1000*m, data:[[0,.210],[1,.555],[2,.898],[3,1.239],[4,1.580],[5,1.925]]},
+  string: {name:'String · f against 1/L', raw:'L / m', y:'f / Hz', good:'inverse', x:'1/L / m⁻¹', map:'f = ½√(T/μ) × 1/L', slope:'m = ½√(T/μ)', intercept:'c = 0 in the ideal model', result:'Wave speed v = 2m', unit:'m s⁻¹', convert:m=>2*m, data:[[.35,141],[.45,110],[.55,90],[.65,76],[.8,62],[1,49.5]]},
+  tension: {name:'String · f against √T', raw:'T / N', y:'f / Hz', good:'root', x:'√T / N¹ᐟ²', map:'f = [1/(2L√μ)]√T', slope:'m = 1/(2L√μ)', intercept:'c = 0 in the ideal model', result:'μ = [1/(2Lm)]², with L = 0.600 m', unit:'kg m⁻¹', convert:m=>1/(1.2*m)**2, data:[[1,18.7],[2,26.1],[3,32.4],[4,37.3],[5,41.4],[6,45.8]]},
+  density: {name:'String · f against 1/√μ', raw:'μ / kg m⁻¹', y:'f / Hz', good:'invroot', x:'1/√μ / (kg m⁻¹)⁻¹ᐟ²', map:'f = [√T/(2L)] × 1/√μ', slope:'m = √T/(2L)', intercept:'c = 0 in the ideal model', result:'T = (2Lm)², with L = 0.600 m', unit:'N', convert:m=>(1.2*m)**2, data:[[.001,52.9],[.0015,43],[.002,37.4],[.0025,33.2],[.003,30.6],[.004,26.3]]},
+  laser: {name:'Diffraction · sin θ against order', raw:'Order n', y:'sin θ', good:'identity', x:'Order n', map:'sin θ = (λ/d)n', slope:'m = λ/d', intercept:'c = 0 at order zero', result:'λ = md, with d = 2.50 µm', unit:'nm', convert:m=>2500*m, data:[[0,0],[1,.254],[2,.506],[3,.761]]},
+  resistivity: {name:'Resistivity · R against L', raw:'L / m', y:'R / Ω', good:'identity', x:'L / m', map:'R = (ρ/A)L', slope:'m = ρ/A', intercept:'A fixed extra resistance can give a positive c', result:'ρ = mA, with d = 0.300 mm', unit:'Ω m', convert:m=>m*Math.PI*.0003**2/4, data:[[.15,2.48],[.25,4.09],[.35,5.64],[.45,7.18],[.55,8.79],[.65,10.43]]},
+  cell: {name:'Cell · terminal voltage against current', raw:'I / A', y:'V / V', good:'identity', x:'I / A', map:'V = −rI + ε', slope:'m = −r', intercept:'c = ε at I = 0', result:'r = −m. Read the fitted intercept separately for ε.', unit:'Ω', convert:m=>-m, data:[[.05,1.50],[.14,1.41],[.22,1.35],[.32,1.25],[.43,1.15],[.54,1.05]]},
+  unfamiliar: {name:'Unfamiliar context · inverse square', raw:'d / m', y:'Sensor output / V', good:'invsq', x:'1/d² / m⁻²', map:'V = k/d² + V₀', slope:'m = k', intercept:'c = background signal V₀', result:'k = m. Read c separately for the background.', unit:'V m²', convert:m=>m, data:[[.2,2.14],[.25,1.42],[.3,1.03],[.4,.66],[.5,.47],[.6,.36]]}
+};
+
+const skills = [
+  ['3.3', 'Plan an investigation', [
+    ['Variables and method', 'State what you change, what you measure and how. Name the apparatus and describe its arrangement. For each control, name the quantity and how you hold it fixed or monitor it.'],
+    ['Choose an instrument', 'Range must cover the measurements. Resolution is its smallest detectable change. Compare that increment with the diameter, extension, time or voltage you actually expect to measure.'],
+    ['Check calibration', 'Verify zero with a true zero input. Correct a known signed zero offset. Where appropriate, use a known standard to check scale accuracy.'],
+    ['Choose readings and analysis', 'Use enough distinct values, well spaced over a useful safe range. Explain which readings you will repeat and what they reveal. Name both graph axes and explain how you will use the slope or intercept.'],
+    ['Identify risks and context', 'Name the hazard and how it could cause harm, then give a practical control. When asked for implications, link a benefit and a risk or limitation to the situation and the evidence.'],
+    ['Anticipate error', 'Name the mechanism, the reading it affects and the change that reduces it. A longer timed distance can reduce the percentage effect of reaction time if the speed is constant.']
+  ]],
+  ['3.4', 'Measure and record', [
+    ['Use the instrument correctly', 'Record the raw measurement to the precision supported by the scale or display. Read an analogue scale square on. Note the unit and any zero correction.'],
+    ['Build a results table', 'Put quantity and unit in each heading, such as I / A. Record repeats in separate columns. Within one raw column match the decimal places to the instrument resolution.'],
+    ['Review sampling', 'More distinct settings reveal a trend. Repeats at each setting measure scatter. A very narrow range can make a gradient unreliable.'],
+    ['Check anomalies', 'Recheck the transcription, setup and that reading. Repeat it if possible. State why any exclusion is justified and retain the original record.'],
+    ['Improve implementation', 'Use a set square to align a ruler or transfer a height. Use a pointer close to a scale, a light gate for short intervals, or a finer scale where size and range justify it.']
+  ]],
+  ['3.5', 'Process and evaluate', [
+    ['Calculate and round', 'Convert to compatible units before substituting. Keep guard digits in intermediate work. Report a sensible number of significant figures and show substituted steps, especially in show-that questions.'],
+    ['Plot and interpret', 'Use quantity and unit on both axes, a sensible grid scale, small crosses and a balanced fit. Draw a large gradient triangle using two points on the line. Give slope units and link it to a physical constant.'],
+    ['Describe the evidence', 'State the trend and use slope, curvature or intercept to support it. Direct proportionality is supported by a straight line through the origin within uncertainty. A straight line may have a nonzero intercept.'],
+    ['Distinguish errors', 'Random variation produces scatter and may be reduced by repeats and averaging. A systematic error shifts readings consistently and needs a change in technique, a correction or calibration.'],
+    ['Evaluate accuracy', 'If uncertainty is known, check whether the accepted value lies within the measured interval. Otherwise, if asked, divide the absolute difference by the accepted value and multiply by 100%. Explain what your evidence supports.'],
+    ['Use command words', 'Describe gives concrete actions or observations. Explain connects the change to its effect. Evaluate uses evidence to judge the method or result and propose a targeted improvement.']
+  ]]
+];
+
+const questions = [
+  ['Planning', 'A wire extends by about 0.4 mm. Which change would most directly make its extension easier to measure?', ['Use a shorter wire of the same material','Use a longer wire with the same area and load','Use heavier clamps','Use a wider range voltmeter'], 1, 'For fixed force and cross-section, ΔL = FL₀/(EA). A longer wire gives a larger extension.'],
+  ['Planning', 'You are varying liquid temperature in a falling-sphere trial. Which control is most relevant?', ['Keep the sphere radius and material fixed','Use a different sphere for each measurement','Change marker spacing each time without measuring it','Change both liquid and sphere together'],0,'The terminal speed depends on radius and density difference as well as viscosity. Hold the sphere properties fixed.'],
+  ['Measuring', 'A micrometer sleeve shows 4.5 mm and the thimble’s 36 mark aligns. What is the reading?', ['4.36 mm','4.53 mm','4.86 mm','5.36 mm'],2,'The sleeve gives 4.50 mm. Add 36 × 0.01 mm = 0.36 mm.'],
+  ['Measuring', 'On a 0.1 mm vernier, the zero lies just after 16 mm and division 4 aligns. The closed jaws read +0.2 mm. What is the corrected length?', ['16.0 mm','16.2 mm','16.4 mm','16.6 mm'],1,'The indicated reading is 16.4 mm. Subtract the positive zero error to get 16.2 mm.'],
+  ['Uncertainty', 'A voltmeter shows 48.0 mV and its display changes in steps of 0.1 mV. Using the Unit 3 single-reading convention, what is the absolute uncertainty?', ['±0.005 mV','±0.05 mV','±0.1 mV','±4.8 mV'],1,'Use half the resolution for a single reading unless the question supplies a different uncertainty.'],
+  ['Uncertainty', 'Three extension readings are 4.8 mm, 5.0 mm and 5.2 mm. What percentage uncertainty should be quoted using the half-range method?', ['0.4%','2%','4%','8%'],2,'The mean is 5.0 mm and half the range is 0.2 mm. 100 × 0.2/5.0 = 4%.'],
+  ['Uncertainty', 'A quantity is 2.50 m ± 0.05 m. What is its fractional (relative) uncertainty?', ['0.02','0.05','0.125','2'],0,'Divide the absolute uncertainty by the magnitude of the reading. The units cancel. 0.02 corresponds to 2%.'],
+  ['Graphing', 'An object drops from rest, and h = ½gt². If h is the vertical variable, what are the horizontal variable and gradient?', ['t and g','t² and 2g','√t and g/2','t² and g/2'],3,'Match h = (g/2)t² with y = mx + c. The units of the slope are m s⁻².'],
+  ['Graphing', 'A student calculates a slope using two neighbouring experimental points. What change improves the estimate?', ['Join every point dot to dot','Use two widely spaced points on the fitted line','Use only the highest experimental value','Force the fitted line through the origin'],1,'Two points far apart on the fitted line reduce the effect of coordinate-reading uncertainty.'],
+  ['Graphing', 'The model is V = ε − Ir and the graph is V against I. How do you obtain r and ε?', ['r is the slope and ε is its reciprocal','Both come from the horizontal intercept','r is the negative of the slope and ε is the vertical intercept','ε is the measured V at the largest I'],2,'Match V = −rI + ε with y = mx + c. At zero current, the model gives V = ε.'],
+  ['Graphing', 'You are testing V = V₀ + k/d². Which horizontal axis makes a straight line possible when V is vertical?', ['d','d²','1/d','1/d²'],3,'The quantity multiplied by k is d⁻². Use it as x and leave V₀ as the intercept.'],
+  ['Graphing', 'A major grid interval is 0.20 A and contains ten small squares. How much current does one small square represent?', ['0.002 A','0.02 A','0.1 A','2.0 A'],1,'Divide the numerical change across a major interval by the number of small squares in it.'],
+  ['Materials', 'Why compare adjacent equal fall intervals before timing a sphere for viscosity?', ['To show the sphere is still speeding up','To confirm the liquid’s density','To check the speeds are the same within measurement uncertainty','To remove buoyancy'],2,'Equal speeds over successive intervals support terminal motion. This is where the net force is zero.'],
+  ['Waves', 'The microphone travels 1.36 m from the first in-phase position to the fifth. Frequency is 1.00 kHz. What speed is indicated?', ['85 m/s','136 m/s','340 m/s','1360 m/s'],2,'Five positions span four intervals. λ = 1.36/4 = 0.340 m, so v = 1000 × 0.340 = 340 m/s.'],
+  ['Waves', 'For the fundamental of a string at fixed length and linear mass density, what happens if tension is quadrupled?', ['Frequency halves','Frequency is unchanged','Frequency doubles','Frequency quadruples'],2,'The fundamental frequency is proportional to the square root of the tension.'],
+  ['Waves', 'A diffraction grating has 400 lines per millimetre. What is the spacing d?', ['2.50 × 10⁻³ m','2.50 × 10⁻⁶ m','4.00 × 10⁻⁵ m','4.00 × 10⁵ m'],1,'400 lines per millimetre is 4.00 × 10⁵ lines per metre. Take the reciprocal.'],
+  ['Electricity', 'Why open the switch between readings in a resistivity experiment?', ['To reduce wire heating and keep resistivity approximately constant','To make the wire longer','To zero the ruler','To increase the current resolution'],0,'Heating can alter the resistance at a fixed length. Limiting the heating makes length the intended changing variable.'],
+  ['Evaluation', 'A fitted straight line misses the origin when the ideal model predicts direct proportionality. What is the best response?', ['Erase points until the line crosses the origin','Always reject the model','Check for a zero offset or another fixed systematic effect','Claim the result is accurate because it is straight'],2,'A nonzero intercept can be evidence of a fixed systematic effect. Consider fit uncertainty and check the method before deciding.'],
+  ['Evaluation', 'A result is (9.70 ± 0.20) m s⁻². The accepted value is 9.81 m s⁻². What does the interval show?', ['The accepted value is outside','The measured value is consistent with the accepted value','There is no uncertainty','The apparatus is proven exact'],1,'The interval is 9.50 to 9.90 m s⁻². It includes 9.81 m s⁻².'],
+  ['Recording', 'A digital balance has a resolution of 0.01 g and shows 2.50 g. How should you record the raw reading?', ['2.5 g','2.500 g','250 g','2.50 g'],3,'Keep the last displayed decimal place. The zero records the instrument precision.']
+];
+
+const written = [
+  ['Unfamiliar context · spring', 'Plan how to determine the spring constant from a series of readings. Include what to measure, how to take reliable readings, a safety precaution and the analysis.', [
+    'Secure the spring to a stable stand. Add a hanger, wait for rest, and note its starting reference reading.',
+    'Change the load in known steps, calculate the added force from mg and measure extension from the starting position with a nearby vertical rule and pointer.',
+    'Read straight on, take several well-spaced values within the linear region, repeat readings where useful, and check recovery on unloading.',
+    'Use a tray under the weights and keep feet clear. Plot force against extension in SI units. The gradient is k in N m⁻¹.'
+  ]],
+  ['Unfamiliar context · refraction', 'Explain how to obtain the refractive index of a transparent block using a ray box and a graph. State how you would reduce angular uncertainty.', [
+    'Trace the shape of the block. Mark a normal where the beam enters, then mark widely separated incident and emergent points on paper. Reconstruct the path through the block.',
+    'Use a protractor centred at the entry point. Measure i and r from the normal over a range of incident angles and record repeats where useful.',
+    'Use a narrow ray and long construction lines. Keep the block stationary and view the angular scale straight on.',
+    'Plot sin i against sin r. For air into the block, the slope approximates n of the block.'
+  ]],
+  ['Critique · trolley', 'A student times a trolley over 0.10 m using a stopwatch, measures each trial once, then fits a gradient using adjacent data points. Suggest three specific improvements and explain why they help.', [
+    'Use light gates or video timing to reduce start/stop reaction-time effects.',
+    'Use a longer measured track section when the intended measurement permits it, giving a longer interval and reducing relative timing uncertainty.',
+    'Repeat each setting and use the mean for random variation. Retest anomalies and keep the different settings well spaced.',
+    'Use two widely separated points on the fitted line so coordinate-reading errors are a smaller fraction of rise and run.'
+  ]],
+  ['Evaluation · sensor in daylight', 'A student tests an inverse-square model for a light sensor. The graph of output against 1/d² is straight with a positive intercept. Explain a possible cause, a check and an application of the result.', [
+    'A fixed background light level can produce a positive offset. Record the reading with the test source off and keep ambient conditions fixed.',
+    'Correct every reading using the measured background or use the intercept to estimate it. Compare the fitted intercept with the independently measured background.',
+    'The model can predict sensor response over the tested distance range. Ambient light is a limitation when using it to estimate distance in changing surroundings.'
+  ]]
+];
+</script>
+<script>
+'use strict';
+const $ = query => document.querySelector(query);
+const fmt = (n, places=4) => Number.isFinite(n) ? (n === 0 ? '0' : (Math.abs(n) >= 1e5 || Math.abs(n) < .0001 ? n.toExponential(places-1).replace(/e\+?/, 'e') : String(Number(n.toPrecision(places))))) : '—';
+const clamp = (number, lo, hi) => Math.min(hi, Math.max(lo, number));
+const options = (items, selected) => items.map(([key,label])=>'<option value="'+key+'"'+(key===selected?' selected':'')+'>'+label+'</option>').join('');
+const list = items => '<ol class="steps">'+items.map(item=>'<li>'+item+'</li>').join('')+'</ol>';
+const escapeHTML = text => String(text).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const inputNumber = query => $(query).value.trim() === '' ? NaN : Number($(query).value);
+const pages = ['overview','practicals','instruments','graphs','uncertainty','practice'];
+let activePage = '';
+function route(){
+  const requested = location.hash.slice(1);
+  if(requested==='main') return;
+  const page = pages.includes(requested) ? requested : 'overview';
+  if(page!==activePage){
+    activePage = page;
+    document.querySelectorAll('.page').forEach(section=>section.hidden=section.id!==page);
+    document.querySelectorAll('nav a').forEach(link=>{
+      if(link.hash==='#'+page) link.setAttribute('aria-current','page');
+      else link.removeAttribute('aria-current');
+    });
+    window.scrollTo(0,0);
+  }
+  paintVisible();
+}
+function canvasContext(canvas, name){
+  const box=canvas.getBoundingClientRect();
+  if(!box.width || !box.height) return null;
+  const w=box.width, h=box.height, dpr=Math.min(window.devicePixelRatio||1,2);
+  canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);
+  const ctx=canvas.getContext('2d');
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+  if(name) canvas.setAttribute('aria-label',name);
+  return {ctx,w,h};
+}
+function stroke(ctx, coords, colour, width=1.5){
+  ctx.strokeStyle=colour;ctx.lineWidth=width;ctx.beginPath();
+  coords.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));
+  ctx.stroke();
+}
+function label(ctx,text,x,y,colour='#d7f2e4',align='left',size=13){
+  ctx.fillStyle=colour;ctx.font='600 '+size+'px system-ui';ctx.textAlign=align;ctx.fillText(text,x,y);
+}
+function circle(ctx,x,y,r,colour){
+  ctx.fillStyle=colour;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();
+}
+function cross(ctx,x,y,r,colour){
+  stroke(ctx,[[x-r,y-r],[x+r,y+r]],colour,1.6);
+  stroke(ctx,[[x-r,y+r],[x+r,y-r]],colour,1.6);
+}
+function heroPlot(){
+  const view=canvasContext($('#hero-plot')); if(!view)return;
+  const {ctx,w,h}=view;
+  const x=30,y=h-44,top=28,right=w-18;
+  for(let i=0;i<=30;i++){const a=x+(right-x)*i/30;stroke(ctx,[[a,top],[a,y]],i%5?'#234538':'#345848',1);}
+  for(let i=0;i<=20;i++){const b=top+(y-top)*i/20;stroke(ctx,[[x,b],[right,b]],i%5?'#234538':'#345848',1);}
+  stroke(ctx,[[x,top],[x,y],[right,y]],'#95c6ae',1.4);
+  const p=(a,b)=>[x+(right-x)*a,y-(y-top)*b];
+  stroke(ctx,[p(.08,.14),p(.92,.83)],'#a2dfc4',2);
+  stroke(ctx,[p(.25,.28),p(.76,.28),p(.76,.70)],'#d5fa80',2);
+  for(const [a,b] of [[.16,.19],[.27,.32],[.39,.37],[.5,.50],[.63,.57],[.72,.68],[.84,.77]])cross(ctx,...p(a,b),4,'#e7ffea');
+  label(ctx,'Δh',...p(.79,.53),'#d5fa80');label(ctx,'Δ(t²)',...p(.50,.17),'#d5fa80','center');
+  label(ctx,'h / m',x,top-8);label(ctx,'t² / s²',right,y+20,'#d7f2e4','right');
+}
+$('#skill-map').innerHTML=skills.map(([number,title,blocks])=>'<article class="panel"><p class="eyebrow">SPECIFICATION '+number+'</p><h3>'+title+'</h3>'+blocks.map(([topic,copy])=>'<details><summary>'+topic+'</summary><p>'+copy+'</p></details>').join('')+'</article>').join('');
+$('#references').innerHTML='<p>The datasets, diagrams and questions here are original teaching examples. Pearson sources used to check scope and exam technique:</p><ul>'+sources.map(([title,description,url])=>'<li><a href="'+url+'">'+title+'</a> · '+description+'</li>').join('')+'</ul>';
+
+const sketches = [
+  'A ball held by an electromagnet above an impact switch. The separation h is measured vertically.',
+  'A falling sphere inside a liquid tube moves between two marked heights in the constant-speed region.',
+  'A loaded wire passes an extension scale. Its diameter is measured separately.',
+  'A loudspeaker and a moveable microphone connect to the two channels of an oscilloscope.',
+  'A signal driver creates one loop on a string through a pulley to a hanging mass.',
+  'A laser passes through a grating. The central and first-order spots appear on the screen.',
+  'Current flows through a selected length of wire. A voltmeter connects across that length.',
+  'An ammeter and adjustable load connect in series with the cell. The voltmeter is across the cell terminals.'
+];
+let experimentIndex=0;
+function drawExperiment(){
+  const view=canvasContext($('#apparatus'),sketches[experimentIndex]);if(!view)return;
+  const {ctx,w,h}=view;
+  const scale=Math.min(w/385,h/197);
+  ctx.translate((w-385*scale)/2,(h-197*scale)/2);ctx.scale(scale,scale);
+  const g='#a6ddc7', a='#d5fa80', dark='#284e42';
+  const line=(pts,col=g,width)=>stroke(ctx,pts,col,width);
+  const t=(s,x,y)=>label(ctx,s,x,y);
+  const block=(x,y,w,h)=>{ctx.fillStyle=dark;ctx.fillRect(x,y,w,h);ctx.strokeStyle=g;ctx.strokeRect(x,y,w,h);};
+  for(let x=9;x<385;x+=17)for(let y=8;y<197;y+=17)circle(ctx,x,y,1,'#345749');
+  if(experimentIndex===0){
+    block(45,15,85,23);t('Electromagnet',145,33);circle(ctx,87,53,9,a);block(41,158,94,15);t('Impact switch',143,170);
+    line([[104,62],[104,153]],a,1);line([[99,62],[109,62]],a);line([[99,153],[109,153]],a);t('h',114,114);
+    block(247,70,105,65);t('Timer',276,107);line([[130,25],[315,25],[315,70]]);line([[135,165],[285,165],[285,135]]);
+  }else if(experimentIndex===1){
+    block(82,17,100,157);ctx.fillStyle='#377561';ctx.fillRect(85,43,94,128);circle(ctx,132,85,9,a);
+    for(const y of [67,148])line([[71,y],[193,y]],g,2);
+    line([[210,67],[210,148]],a);t('d',221,109);t('Marker 1',246,71);t('Marker 2',246,153);t('Viscous liquid',215,185);
+  }else if(experimentIndex===2){
+    block(68,21,71,14);line([[101,35],[101,137]],a,2);line([[102,110],[154,110]],g);block(77,137,47,37);
+    block(157,73,23,72);for(let y=80;y<144;y+=8)line([[159,y],[168,y]]);
+    t('Clamp',145,33);t('Extension scale',187,92);t('Load',131,158);t('Gauge length',19,99);
+  }else if(experimentIndex===3){
+    block(23,79,30,55);line([[53,91],[85,76],[85,136],[53,122],[53,91]],a,2);t('Speaker',18,154);
+    for(let x=101;x<215;x+=24)line([[x,96],[x+8,103],[x,111]],g);
+    circle(ctx,224,104,10,a);t('Microphone',184,154);block(263,14,98,54);t('Scope',288,45);
+    line([[224,94],[224,52],[263,52]]);line([[37,79],[37,29],[263,29]]);
+  }else if(experimentIndex===4){
+    block(18,79,48,42);t('Driver',18,138);circle(ctx,315,105,14,g);
+    const points=Array.from({length:65},(_,i)=>[66+i*249/64,105-46*Math.sin(i*Math.PI/64)]);line(points,a,2.4);
+    line([[329,107],[329,154]],a,2);block(311,154,37,22);t('Mass',269,171);t('Node',72,125);t('Node',270,124);t('Antinode',165,44);
+  }else if(experimentIndex===5){
+    block(15,89,74,28);t('Laser',25,82);line([[120,74],[120,132]],g,4);t('Grating',94,61);line([[335,25],[335,175]],g,3);t('Screen',301,191);
+    for(const y of [48,103,158]){line([[89,103],[120,103],[335,y]],a);circle(ctx,335,y,4,a);}
+    t('n = 1',344,52);t('n = 0',344,107);t('n = −1',344,162);
+  }else{
+    const cell=experimentIndex===7;
+    line([[40,50],[155,50]],g,2);line([[175,50],[334,50],[334,151],[40,151],[40,50]],g,2);
+    line([[156,37],[156,63]],a,2);line([[174,43],[174,57]],a,2);t(cell?'Cell':'Supply',133,26);
+    circle(ctx,334,96,15,dark);t('A',330,101);
+    if(cell){
+      line([[108,50],[108,110],[150,110]]);line([[180,110],[224,110],[224,50]]);
+      circle(ctx,165,110,15,dark);t('V',161,115);block(202,141,65,20);line([[214,168],[257,131]],a,2);t('Load',272,171);
+    }else{
+      block(94,145,180,12);t('Wire specimen',117,177);line([[123,151],[123,105],[169,105]]);line([[198,105],[239,105],[239,151]]);
+      circle(ctx,184,105,15,dark);t('V',180,110);circle(ctx,123,151,4,a);circle(ctx,239,151,4,a);
+    }
+  }
+}
+function renderExperiment(){
+  $('#experiment-list').innerHTML=experiments.map((e,i)=>'<button class="side-button" type="button" data-experiment="'+i+'" aria-pressed="'+(i===experimentIndex)+'"><span class="badge">CP '+(i+1)+'</span>'+e.name+'</button>').join('');
+  const e=experiments[experimentIndex];
+  $('#experiment-view').innerHTML='<div class="panel lab-header"><div><p class="eyebrow">'+e.topic+' · SPECIFICATION POINT '+e.point+'</p><h2>'+e.name+'</h2></div><button class="button primary" id="experiment-data" type="button">Use its data in Graph Studio</button></div>'+
+    '<div class="apparatus"><canvas id="apparatus" role="img"></canvas><div class="notes"><p class="eyebrow">APPARATUS SCHEMATIC</p><p>'+e.setup+'</p><p class="formula">'+e.formula+'</p></div></div>'+
+    '<div class="panel pad stack"><h2>Method</h2><p class="muted">'+e.variables+'</p>'+list(e.method)+'</div>'+
+    '<div class="two-col" style="margin-top:12px"><article class="panel pad stack"><h3>Improve the measurements</h3><p>'+e.quality+'</p></article><article class="panel pad stack"><h3>Safety and precautions</h3><p>'+e.safety+'</p></article></div>'+
+    '<p class="callout"><strong>Apply it to a new setup.</strong> '+e.transfer+'</p>';
+  $('#experiment-data').addEventListener('click',()=>{setGraph(e.graph);location.hash='graphs';});
+  drawExperiment();
+}
+$('#experiment-list').addEventListener('click',event=>{
+  const button=event.target.closest('[data-experiment]');if(!button)return;
+  experimentIndex=Number(button.dataset.experiment);renderExperiment();$('[data-experiment="'+experimentIndex+'"]').focus();
+});
+
+let instrumentIndex=0, reading=instruments[0].value, zeroMode=0;
+function readModel(instrument, setting, offset){
+  const indicated=Number((setting+offset).toFixed(instrument.dp));
+  if(instrument.id==='ruler')return {indicated,answer:indicated-20};
+  if(instrument.id==='scope')return {indicated,answer:indicated*.5};
+  if(instrument.id==='gate')return {indicated:setting,answer:50/setting};
+  return {indicated,answer:setting};
+}
+function drawInstrument(){
+  const instrument=instruments[instrumentIndex];
+  const {id,unit,dp}=instrument;
+  const {indicated}=readModel(instrument,reading,zeroMode);
+  const view=canvasContext($('#instrument-dial'));if(!view)return;
+  const {ctx,w,h}=view, cream='#ebfff2', accent='#d5fa80', line='#6f9f8e', dark='#1f493a';
+  const mark=(coords,c=cream,size)=>stroke(ctx,coords,c,size);
+  const text=(s,x,y,c=cream,a='left',size=13)=>label(ctx,s,x,y,c,a,size);
+  let description='';
+  if(id==='vernier'){
+    const main=Math.floor(indicated+1e-9), division=Math.round((indicated-main)*10);
+    const step=w/16, origin=w*.28, zero=origin+division*step/10;
+    ctx.fillStyle=dark;ctx.fillRect(11,39,w-22,70);
+    for(let i=-4;i<=12;i++){
+      const x=origin+i*step;
+      if(x<14||x>w-14||main+i<0)continue;
+      mark([[x,63],[x,105]]);
+      text(main+i,x,56,cream,'center',11);
+    }
+    ctx.fillStyle='#326652';ctx.fillRect(zero-6,109,9*step+16,53);
+    for(let i=0;i<=10;i++){
+      const x=zero+i*step*.9;
+      mark([[x,110],[x,i%5===0?137:129]],cream,i%5===0?1.8:1);
+      if(i%5===0)text(i,x,153,cream,'center',12);
+    }
+    text('Main scale / mm',13,26,accent);
+    text('Vernier scale',13,184,accent);
+    description='Main scale just before the vernier zero: '+main+' millimetres. Vernier division '+division+' aligns.';
+  }else if(id==='micro'){
+    const tick=Math.floor((indicated+1e-9)*2), barrel=Math.round((indicated-tick/2)*100);
+    const margin=w*.66, split=margin+10, step=Math.min(w/16,35);
+    ctx.fillStyle=dark;ctx.fillRect(12,63,split-12,79);
+    mark([[12,103],[split,103]],line,2);
+    for(let i=-10;i<=0;i++){
+      const x=margin+i*step, half=tick+i;
+      if(x<15||half<0)continue;
+      const top=half%2===0;
+      mark([[x,103],[x,top?79:127]],cream,1.7);
+      if(top)text(half/2,x,75,cream,'center',12);
+    }
+    ctx.fillStyle='#326652';ctx.fillRect(split,37,w-split-12,132);
+    for(let i=-5;i<=5;i++){
+      const y=103-i*9, scale=(barrel+i+50)%50;
+      mark([[split,y],[split+(scale%5===0?26:15),y]],i===0?accent:cream,i===0?2:1);
+      if(scale%5===0)text(scale,split+31,y+4,cream,'left',11);
+    }
+    text('Sleeve / mm',13,27,accent);text('Thimble',split,27,accent);
+    description='Last visible sleeve mark '+(tick/2).toFixed(1)+' millimetres. Thimble line '+barrel+' aligns with the datum.';
+  }else if(id==='ruler'||id==='force'){
+    const ruler=id==='ruler', max=ruler?110:10, start=ruler?10:0, small=ruler?1:.1, major=ruler?10:1;
+    const x=value=>21+(w-42)*(value-start)/(max-start);
+    ctx.fillStyle=dark;ctx.fillRect(12,67,w-24,62);
+    for(let i=0;i<=Math.round((max-start)/small);i++){
+      const number=start+i*small, big=i%10===0, position=x(number);
+      mark([[position,127],[position,big?91:(i%5===0?103:114)]],cream,big?1.5:1);
+      if(big)text(Number(number.toFixed(1)),position,87,cream,'center',11);
+    }
+    const end=x(indicated);
+    if(ruler)ctx.fillStyle=accent,ctx.fillRect(x(20),145,end-x(20),9);
+    mark([[end,132],[end,165]],accent,2);
+    if(ruler)mark([[x(20),132],[x(20),165]],accent,2);
+    text(ruler?'Endpoint readings on the rule / mm':'Force scale / N',14,34,accent);
+    description=ruler?'Object starts at 20 millimetres and ends at '+indicated+' millimetres.':'The pointer aligns with '+indicated.toFixed(1)+' newtons.';
+  }else if(id==='protractor'){
+    const radius=Math.min(w*.37,135), cx=w/2, cy=h-28;
+    const p=(theta,r)=>[cx+r*Math.cos(theta*Math.PI/180),cy-r*Math.sin(theta*Math.PI/180)];
+    ctx.beginPath();ctx.strokeStyle=line;ctx.arc(cx,cy,radius,Math.PI,2*Math.PI);ctx.stroke();
+    for(let d=0;d<=180;d++)if(d%5===0||Math.abs(d-indicated)<8){
+      mark([p(d,radius),p(d,radius-(d%10===0?14:7))],cream,1);
+      if(d%20===0)text(d,...p(d,radius-25),cream,'center',11);
+    }
+    mark([[cx-radius,cy],[cx+radius,cy]],line);
+    mark([[cx,cy],p(indicated,radius+5)],accent,2.4);
+    text('Measure from the 0° normal',14,20,accent);
+    description='From the zero line on the right, the ray aligns with '+indicated+' degrees.';
+  }else if(id==='scope'){
+    const x0=18, x1=w-18, y0=26, y1=h-31, divisions=12;
+    const dx=(x1-x0)/divisions, wave=indicated;
+    for(let i=0;i<=divisions;i++)mark([[x0+i*dx,y0],[x0+i*dx,y1]],line,1);
+    for(let i=0;i<=6;i++){const y=y0+(y1-y0)*i/6;mark([[x0,y],[x1,y]],line,1);}
+    mark(Array.from({length:241},(_,i)=>[x0+(x1-x0)*i/240,(y0+y1)/2-40*Math.sin(2*Math.PI*divisions*i/240/wave)]),accent,2.4);
+    text('Timebase: 0.5 ms/div',x0,h-10,accent);
+    description='A complete cycle spans '+wave+' horizontal divisions at zero point five milliseconds per division.';
+  }else if(id==='cylinder'){
+    const x=w*.42, y0=27,y1=172, y=val=>y1-(y1-y0)*val/110;
+    ctx.fillStyle='#326652';ctx.beginPath();ctx.moveTo(x-34,y(indicated)-8);ctx.quadraticCurveTo(x,y(indicated)+8,x+34,y(indicated)-8);ctx.lineTo(x+34,y1);ctx.lineTo(x-34,y1);ctx.fill();
+    mark([[x-34,y0],[x-34,y1],[x+34,y1],[x+34,y0]],cream);
+    for(let i=0;i<=100;i++){
+      const yy=y(i), heavy=i%10===0;
+      mark([[x+34,yy],[x+34+(heavy?16:6),yy]],line,1);
+      if(heavy)text(i,x+54,yy+3,cream,'left',11);
+    }
+    mark([[x-48,y(indicated)],[x+53,y(indicated)]],accent,1);
+    text('mL',x+70,28,accent);
+    description='The bottom of the concave meniscus is at '+indicated+' millilitres.';
+  }else{
+    const show=id==='gate'?String(indicated)+' ms':indicated.toFixed(dp)+' '+unit;
+    ctx.fillStyle='#d5f2d7';ctx.fillRect(w*.15,47,w*.70,103);
+    text(show,w*.5,112,'#16372b','center',Math.min(50,w/6));
+    text(id==='gate'?'Card length 50.0 mm · beam interrupted':'Digital display',w*.5,177,accent,'center');
+    description='The digital display reads '+show+'.';
+  }
+  $('#instrument-dial').setAttribute('aria-label',description);
+}
+function renderInstrument(){
+  const i=instruments[instrumentIndex];
+  $('#instrument-list').innerHTML=instruments.map((a,n)=>'<button class="side-button" type="button" data-instrument="'+n+'" aria-pressed="'+(n===instrumentIndex)+'">'+a.name+'</button>').join('');
+  const calibrates=i.id==='micro'||i.id==='vernier';
+  const answerLabel=i.id==='ruler'?'Object length':i.id==='scope'?'Wave period':i.id==='gate'?'Speed through the gate':'Corrected reading';
+  $('#instrument-view').innerHTML='<div class="panel lab-header"><div><p class="eyebrow">'+i.group+' · VIRTUAL INSTRUMENT</p><h2>'+i.name+'</h2><p>'+i.res+'</p></div></div>'+
+    '<div class="dial"><p class="eyebrow">READ THE INSTRUMENT</p><canvas role="img" id="instrument-dial"></canvas><div class="controls"><label for="instrument-slider">Change the setting</label><input type="range" id="instrument-slider" min="'+i.min+'" max="'+i.max+'" step="'+i.step+'" value="'+reading+'"><button type="button" class="button" id="new-reading">New reading</button></div></div>'+
+    '<div class="panel pad stack"><h2>Check your reading</h2><p>'+i.read+'</p>'+
+    (calibrates?'<label class="field"><span>Zero reading with jaws closed</span><select id="zero-mode">'+options([['0','0 mm (calibrated)'],[String(3*i.step),'+ '+(3*i.step).toFixed(i.dp)+' mm'],[String(-2*i.step),'− '+(2*i.step).toFixed(i.dp)+' mm']],String(zeroMode))+'</select></label>':'')+
+    '<form class="inline-form" id="instrument-answer"><label><span>'+answerLabel+' / '+i.unit+'</span><input id="reading-value" type="number" step="any" required autocomplete="off"></label><button class="button primary" type="submit">Check</button><button type="button" class="button secondary" id="show-reading">Show answer</button></form><p class="feedback" id="reading-feedback" role="status"></p></div>'+
+    '<div class="two-col" style="margin-top:12px"><article class="panel pad stack"><h3>How to use it</h3><p>'+i.use+'</p></article><article class="panel pad stack"><h3>Watch the measurement technique</h3><p>'+i.pitfall+'</p></article></div>';
+  const clear=()=>{$('#reading-feedback').textContent='';$('#reading-value').value='';drawInstrument();};
+  $('#instrument-slider').addEventListener('input',event=>{reading=Number(event.target.value);if(reading+zeroMode<0)reading=Number((-zeroMode).toFixed(i.dp));event.target.value=reading;clear();});
+  $('#new-reading').addEventListener('click',()=>{
+    const min=Math.max(i.min,-zeroMode);
+    reading=Number((min+(1+Math.floor(Math.random()*Math.max(1,(i.max-min)/i.step-1)))*i.step).toFixed(i.id==='scope'?1:i.dp));
+    reading=clamp(reading,min,i.max);$('#instrument-slider').value=reading;clear();
+  });
+  if(calibrates)$('#zero-mode').addEventListener('change',event=>{zeroMode=Number(event.target.value);if(reading+zeroMode<0){reading=Number((-zeroMode).toFixed(i.dp));$('#instrument-slider').value=reading;}clear();});
+  function check(reveal){
+    const v=inputNumber('#reading-value'), {answer,indicated}=readModel(i,reading,zeroMode);
+    const correct=Math.abs(v-answer)<.5*10**(-i.dp)+1e-10;
+    const working=i.id==='ruler'?indicated+' − 20 = ':i.id==='scope'?indicated+' × 0.5 = ':i.id==='gate'?'0.0500 ÷ '+(indicated/1000).toFixed(3)+' ≈ ':zeroMode?indicated.toFixed(i.dp)+' − ('+zeroMode.toFixed(i.dp)+') = ':'';
+    const out=$('#reading-feedback');
+    out.classList.toggle('wrong',!reveal&&!correct);
+    out.textContent=reveal||correct?(correct&&!reveal?'Correct. ':'')+working+answer.toFixed(i.dp)+' '+i.unit+'.':'Check the scale and units, then try again.';
+  }
+  $('#instrument-answer').addEventListener('submit',event=>{event.preventDefault();check(false);});
+  $('#show-reading').addEventListener('click',()=>check(true));
+  drawInstrument();
+}
+$('#instrument-list').addEventListener('click',event=>{
+  const button=event.target.closest('[data-instrument]');if(!button)return;
+  instrumentIndex=Number(button.dataset.instrument);reading=instruments[instrumentIndex].value;zeroMode=0;
+  renderInstrument();$('[data-instrument="'+instrumentIndex+'"]').focus();
+});
+
+const transforms={
+  identity:['Unchanged',x=>x,'x'],square:['Square',x=>x*x,'x²'],inverse:['Reciprocal',x=>1/x,'1/x'],
+  root:['Square root',Math.sqrt,'√x'],invroot:['Reciprocal square root',x=>1/Math.sqrt(x),'1/√x'],
+  invsq:['Reciprocal square',x=>1/(x*x),'1/x²']
+};
+let graphKey='fall',transform='identity',graphScale='data',fitMode='auto',plotCount=Infinity,manual=[0,100],triangle=82;
+let lastPlot;
+const slopeUnits={fall:'m s⁻²',viscosity:'(m s⁻¹)/mm²',young:'N/mm',sound:'m',string:'Hz m',tension:'Hz N⁻¹ᐟ²',density:'Hz (kg m⁻¹)¹ᐟ²',laser:'dimensionless',resistivity:'Ω/m',cell:'Ω',unfamiliar:'V m²'};
+function setGraph(key){
+  graphKey=key;transform='identity';graphScale='data';fitMode='auto';plotCount=Infinity;manual=[0,100];triangle=82;
+  renderGraph();
+}
+function regression(points){
+  const n=points.length;
+  const sx=points.reduce((sum,[x])=>sum+x,0), sy=points.reduce((sum,[,y])=>sum+y,0);
+  const sxx=points.reduce((sum,[x])=>sum+x*x,0), sxy=points.reduce((sum,[x,y])=>sum+x*y,0);
+  const m=(n*sxy-sx*sy)/(n*sxx-sx*sx);
+  return {m,c:(sy-m*sx)/n};
+}
+function axis(values,origin){
+  let lo=Math.min(...values), hi=Math.max(...values);
+  if(origin)lo=Math.min(0,lo),hi=Math.max(0,hi);
+  const span=hi-lo || 1;
+  const target=span/6, magnitude=10**Math.floor(Math.log10(target));
+  const step=([1,2,5,10].find(number=>number>=target/magnitude)||10)*magnitude;
+  const min=Math.floor((lo+step*1e-8)/step)*step, max=Math.ceil((hi-step*1e-8)/step)*step;
+  return {min,max:max===min?min+step:max,step};
+}
+function axisName(g){
+  if(transform===g.good)return g.x;
+  if(transform==='identity')return g.raw;
+  const [quantity,unit]=g.raw.split(' / ');
+  const name=transforms[transform][2].replace('x',quantity);
+  const exponent={square:'²',inverse:'⁻¹',root:'¹ᐟ²',invroot:'⁻¹ᐟ²',invsq:'⁻²'}[transform];
+  return name+(unit?' / '+(unit.length>2?'('+unit+')':unit)+exponent:'');
+}
+function graphPoints(){
+  return graphCases[graphKey].data.map(([x,y])=>[transforms[transform][1](x),y]);
+}
+function renderGraph(){
+  const c=graphCases[graphKey], points=graphPoints();
+  const table='<div class="scroll-table"><table><thead><tr><th scope="col">Row</th><th scope="col">'+c.raw+'</th>'+(transform!=='identity'?'<th scope="col">'+axisName(c)+'</th>':'')+'<th scope="col">'+c.y+'</th></tr></thead><tbody>'+
+    c.data.map(([x,y],i)=>'<tr class="'+(i===plotCount?'plot-target':'')+'"><td>'+(i+1)+'</td><td>'+fmt(x)+'</td>'+(transform!=='identity'?'<td>'+fmt(points[i][0],6)+'</td>':'')+'<td>'+fmt(y)+'</td></tr>').join('')+'</tbody></table></div>';
+  $('#graph-view').innerHTML='<div class="panel pad controls"><label><span>Dataset</span><select id="graph-case">'+options(Object.entries(graphCases).map(([k,g])=>[k,g.name]),graphKey)+'</select></label>'+
+    '<label><span>Transform horizontal variable</span><select id="graph-transform">'+options(Object.entries(transforms).filter(([key])=>!['inverse','invroot','invsq'].includes(key)||c.data.every(([x])=>x!==0)).map(([k,t])=>[k,t[0]]),transform)+'</select></label>'+
+    '<label><span>Axis range</span><select id="graph-scale">'+options([['data','Fit the data range'],['zero','Include zero']],graphScale)+'</select></label></div>'+
+    '<div class="graph-layout"><article class="panel graph-card"><div class="controls"><button class="button secondary" id="plot-mode">'+(plotCount===Infinity?'Plot each point':'Show all points')+'</button>'+
+    '<label><span>Fit line</span><select id="fit-mode">'+options([['off','Hide'],['auto','Calculated best fit'],['manual','Adjust a line']],fitMode)+'</select></label></div>'+
+    '<canvas id="graph-canvas" role="img" aria-label="Scatter plot of the chosen physics data with a fitted straight line and gradient triangle."></canvas>'+
+    '<p class="muted" id="grid-reading"></p><p class="feedback" id="plot-feedback" role="status"></p>'+
+    '<form id="plot-form" class="inline-form" '+(plotCount>=c.data.length?' hidden':'')+'><label><span>Horizontal value</span><input id="plot-x" type="number" step="any" required></label><label><span>Vertical value</span><input id="plot-y" type="number" step="any" required></label><button type="submit" class="button primary">Place cross</button></form>'+
+    '<div class="graph-controls-bottom"><div class="controls graph-control" id="manual-fit" '+(fitMode!=='manual'?' hidden':'')+'><label>Left line height<input id="line-left" type="range" min="-30" max="130" value="'+manual[0]+'"></label><label>Right line height<input id="line-right" type="range" min="-30" max="130" value="'+manual[1]+'"></label></div>'+
+    '<label class="range-input" id="triangle-control" '+(fitMode==='off'?' hidden':'')+'>Triangle span <input id="triangle" type="range" min="15" max="100" value="'+triangle+'"></label></div></article>'+
+    '<aside class="panel pad stack graph-info"><div><h2>Map the equation</h2><p class="equation">'+c.map+'</p><div class="mapping"><div><b>y</b> · '+c.y+'</div><div><b>x</b> · '+c.x+'</div></div><p>'+c.slope+'<br>'+c.intercept+'</p></div><div id="fit-result"></div><div><h3>Results table</h3>'+table+'</div></aside></div>'+
+    '<details class="panel resource"><summary>How to draw and interpret an exam graph</summary><div class="two-col"><div><p><strong>Choose the axes.</strong> Rewrite in the form y = mx + c. A variable, its square, a reciprocal, or a square root can serve as x. Keep physical units in the transformed label. A ratio such as sin θ is dimensionless. On axes scaled by powers of ten, use the actual quantities when calculating the gradient.</p><p><strong>Set a scale.</strong> Aim to use at least half the available width and height when the data allow it. Choose intervals like 1, 2 or 5 times a power of ten. Divide each major interval by its number of small squares. Axes may begin away from zero where appropriate.</p></div><div><p><strong>Plot and fit.</strong> Use small accurate crosses. Draw one balanced line for a linear trend. Investigate a point far from the trend. Draw a large triangle between two points on the line, using at least half the fitted span when possible.</p><p><strong>Read the physics.</strong> Gradient is rise divided by run, in y units per x unit. When x = 0 is off the plot, extend the line or calculate c = y − mx. Check intercept, scatter and the expected relationship before making a claim.</p></div></div></details>';
+  $('#graph-case').addEventListener('change',e=>{setGraph(e.target.value);$('#graph-case').focus();});
+  $('#graph-transform').addEventListener('change',e=>{transform=e.target.value;renderGraph();$('#graph-transform').focus();});
+  $('#graph-scale').addEventListener('change',e=>{graphScale=e.target.value;paintGraph();});
+  $('#fit-mode').addEventListener('change',e=>{
+    const axes=lastPlot;
+    if(e.target.value==='manual'&&axes&&Number.isFinite(axes.fit.m)){
+      const yrange=axes.ay.max-axes.ay.min;
+      const xs=axes.xEnds;
+      manual=xs.map(x=>clamp(Math.round(100*(axes.fit.m*x+axes.fit.c-axes.ay.min)/yrange),-30,130));
+    }
+    fitMode=e.target.value;renderGraph();$('#fit-mode').focus();
+  });
+  $('#line-left').addEventListener('input', e=>{manual[0]=Number(e.target.value);paintGraph();});
+  $('#line-right').addEventListener('input', e=>{manual[1]=Number(e.target.value);paintGraph();});
+  $('#triangle').addEventListener('input', e=>{triangle=Number(e.target.value);paintGraph();});
+  $('#plot-mode').addEventListener('click',()=>{
+    plotCount=plotCount===Infinity?0:Infinity;
+    if(plotCount===0)fitMode='off';
+    renderGraph();$('#plot-mode').focus();
+    if(plotCount===0)$('#plot-feedback').textContent='Place the cross for row 1. Click the plot or enter the coordinates below.';
+  });
+  $('#graph-canvas').addEventListener('click',event=>{
+    if(!lastPlot||plotCount>=c.data.length)return;
+    const box=event.currentTarget.getBoundingClientRect();
+    tryPlot(lastPlot.dataX(event.clientX-box.left),lastPlot.dataY(event.clientY-box.top));
+  });
+  $('#plot-form').addEventListener('submit',event=>{event.preventDefault();tryPlot(inputNumber('#plot-x'),inputNumber('#plot-y'),true);});
+  paintGraph();
+}
+function tryPlot(x,y,entered=false){
+  const points=graphPoints(), expected=points[plotCount];
+  if(!expected||!lastPlot)return;
+  const {ax,ay}=lastPlot;
+  const good=Math.abs(x-expected[0])<=ax.step/20+1e-10&&Math.abs(y-expected[1])<=ay.step/20+1e-10;
+  if(good){
+    plotCount++;
+    if(plotCount===points.length)fitMode='auto';
+    renderGraph();
+    if(entered&&plotCount<points.length)$('#plot-x').focus();
+  }
+  const feedback=$('#plot-feedback');
+  feedback.classList.toggle('wrong',!good);
+  feedback.textContent=good?(plotCount===points.length?'All points plotted. Compare the fit with the trend.':'Cross placed. Next: row '+(plotCount+1)+'.'):'Check the values for row '+(plotCount+1)+'. Aim for half a small square in each direction.';
+}
+function paintGraph(){
+  const view=canvasContext($('#graph-canvas'));if(!view)return;
+  const {ctx,w,h}=view, c=graphCases[graphKey], points=graphPoints(), automatic=regression(points);
+  const ax=axis(points.map(p=>p[0]),graphScale==='zero'), ay=axis(points.map(p=>p[1]),graphScale==='zero');
+  const left=w<400?51:66,right=w-16,top=24,bottom=h-44;
+  const X=x=>left+(x-ax.min)*(right-left)/(ax.max-ax.min),Y=y=>bottom-(y-ay.min)*(bottom-top)/(ay.max-ay.min);
+  const dataX=x=>ax.min+(x-left)*(ax.max-ax.min)/(right-left),dataY=y=>ay.min+(bottom-y)*(ay.max-ay.min)/(bottom-top);
+  const px=points.map(p=>p[0]), xEnds=[Math.min(...px),Math.max(...px)];
+  const plotDrawn=points.slice(0,plotCount===Infinity?points.length:plotCount);
+  let fit=automatic;
+  if(fitMode==='manual'){
+    const yy=manual.map(value=>ay.min+value*(ay.max-ay.min)/100);
+    const m=(yy[1]-yy[0])/(xEnds[1]-xEnds[0]);
+    fit={m,c:yy[0]-m*xEnds[0]};
+  }
+  lastPlot={ax,ay,dataX,dataY,fit,xEnds};
+  const drawTicks=(spec,vertical)=>{
+    const count=Math.round((spec.max-spec.min)/spec.step)*10;
+    for(let i=0;i<=count;i++){
+      const number=spec.min+i*spec.step/10, heavy=i%10===0;
+      if(vertical){const y=Y(number);stroke(ctx,[[left,y],[right,y]],heavy?'#b6cfc1':'#e9f1e9',1);if(heavy)label(ctx,fmt(number,3),left-5,y+4,'#426155','right',11);}
+      else{const x=X(number);stroke(ctx,[[x,top],[x,bottom]],heavy?'#b6cfc1':'#e9f1e9',1);if(heavy)label(ctx,fmt(number,3),x,bottom+15,'#426155','center',11);}
+    }
+  };
+  drawTicks(ax,false);drawTicks(ay,true);
+  stroke(ctx,[[left,top],[left,bottom],[right,bottom]],'#2d5949',1.4);
+  label(ctx,c.y,left,16,'#274f40','left',12);
+  label(ctx,axisName(c),right,h-5,'#274f40','right',12);
+  let fitHTML='<p class="muted">Show a fitted line to measure its gradient and intercept.</p>';
+  if(fitMode!=='off'&&plotDrawn.length===points.length){
+    const baseY=x=>fit.m*x+fit.c, width=(xEnds[1]-xEnds[0])*triangle/100;
+    const xa=(xEnds[0]+xEnds[1]-width)/2,xb=xa+width,ya=baseY(xa),yb=baseY(xb);
+    ctx.save();ctx.beginPath();ctx.rect(left,top,right-left,bottom-top);ctx.clip();
+    stroke(ctx,[[X(ax.min),Y(baseY(ax.min))],[X(ax.max),Y(baseY(ax.max))]],'#146b4b',2.3);
+    stroke(ctx,[[X(xa),Y(ya)],[X(xb),Y(ya)],[X(xb),Y(yb)]],'#96550c',2);
+    circle(ctx,X(xa),Y(ya),3,'#96550c');circle(ctx,X(xb),Y(yb),3,'#96550c');
+    ctx.restore();
+    fitHTML='<h3>Read the fit</h3><p>Run Δx = '+fmt(width)+' · Rise Δy = '+fmt(yb-ya)+'</p><p><strong>m = '+fmt(fit.m)+(transform===c.good?' '+slopeUnits[graphKey]:'')+'</strong> · <strong>c = '+fmt(fit.c)+'</strong></p><p class="muted">Gradient units = vertical units ÷ horizontal units.</p>'+
+    (transform===c.good?'<p class="callout">'+c.result+'<br><strong>'+fmt(c.convert(fit.m))+' '+c.unit+'</strong></p>':'<p class="callout caution">The current horizontal axis does not match the model. Choose the transform shown in the equation to extract the physical constant.</p>');
+  }else if(plotDrawn.length!==points.length)fitHTML='<p class="muted">Finish plotting the crosses to compare the fit with the data.</p>';
+  for(const [x,y] of plotDrawn)cross(ctx,X(x),Y(y),3.7,'#193b30');
+  $('#fit-result').innerHTML=fitHTML;
+  $('#grid-reading').textContent='One small square: '+fmt(ax.step/10)+' horizontally, '+fmt(ay.step/10)+' vertically.';
+}
+
+const uncModes=[['single','Single reading: half-resolution'],['repeat','Repeated readings: half-range'],['ends','Difference of two readings'],['given','Given uncertainty or percentage']];
+let uncMode='single';
+const uncDefaults={
+  single:['Voltmeter',1.48,.01,'V'],
+  repeat:['Wire diameter','0.402, 0.396, 0.401, 0.397',.001,'mm'],
+  ends:['Length from two ruler marks',20,67,1,'mm'],
+  given:['Compare a measurement to an accepted value',9.70,.20,9.81,'m/s²']
+};
+let uncertaintyState;
+const numField=(id,label,value,min='')=>'<label><span>'+label+'</span><input type="number" id="'+id+'" step="any" value="'+value+'" '+(min?'min="'+min+'"':'')+' required></label>';
+function calcUncertainty(mode, args){
+  if(mode==='single')return {value:args.value,delta:args.res/2,working:fmt(args.res)+' ÷ 2 = '+fmt(args.res/2)};
+  if(mode==='repeat'){
+    const values=args.values, mean=values.reduce((sum,value)=>sum+value,0)/values.length;
+    const min=Math.min(...values),max=Math.max(...values),delta=max===min?args.res/2:(max-min)/2;
+    return {value:mean,delta,min,max,values,working:max===min?'All readings coincide. Half the resolution = '+fmt(delta):'('+fmt(max)+' − '+fmt(min)+') ÷ 2 = '+fmt(delta)};
+  }
+  if(mode==='ends')return {value:Math.abs(args.b-args.a),delta:args.res,working:'Two endpoint uncertainties: '+fmt(args.res/2)+' + '+fmt(args.res/2)+' = '+fmt(args.res)};
+  const delta=args.percent ? Math.abs(args.value)*args.delta/100:args.delta;
+  return {value:args.value,delta,reference:args.reference,working:args.percent?'|'+fmt(args.value)+'| × '+fmt(args.delta)+'/100 = '+fmt(delta):'Use the absolute uncertainty provided: '+fmt(delta)};
+}
+function renderUncertainty(){
+  const [title,a,b,c,d]=uncDefaults[uncMode];
+  let fields='',unit=c;
+  if(uncMode==='single')fields=numField('unc-value','Reading',a)+numField('unc-resolution','Instrument resolution',b,'0');
+  if(uncMode==='repeat'){
+    fields='<label><span>Repeats (comma separated)</span><input type="text" id="unc-repeats" value="'+a+'" required></label>'+numField('unc-resolution','Instrument resolution',b,'0');
+  }
+  if(uncMode==='ends'){
+    fields=numField('unc-a','First reading',a)+numField('unc-b','Second reading',b)+numField('unc-resolution','Resolution at each end',c,'0');unit=d;
+  }
+  if(uncMode==='given'){
+    fields=numField('unc-value','Measured value',a)+numField('unc-delta','Uncertainty',b,'0')+'<label><span>Uncertainty type</span><select id="unc-delta-type"><option value="absolute">Absolute</option><option value="percent">Percentage</option></select></label>'+numField('unc-ref','Accepted value',c);unit=d;
+  }
+  $('#uncertainty-view').innerHTML='<div class="two-col"><article class="panel pad stack"><h2>Calculate it</h2><label class="field"><span>Measurement type</span><select id="unc-mode">'+options(uncModes,uncMode)+'</select></label><p><strong>'+title+'</strong></p><form id="unc-form" class="inline-form">'+fields+'<label><span>Unit</span><input id="unc-unit" type="text" value="'+unit+'" maxlength="16" size="6"></label><button class="button primary" type="submit">Calculate</button></form><p id="unc-input-status" class="feedback wrong" role="status"></p><div id="unc-result" class="stack" role="status"></div></article>'+
+    '<article class="panel pad stack"><h2>See the interval</h2><p class="muted">The central estimate is marked on the scale. The shaded interval extends one absolute uncertainty to each side.</p><canvas id="unc-canvas" class="unc-plot" role="img"></canvas><p id="unc-compare" class="callout"></p></article></div>'+
+    '<div class="two-col" style="margin-top:12px"><article class="panel pad stack"><h2>Pick the right rule</h2><p><strong>One reading.</strong> Use half the resolution for WPH13 when no uncertainty is supplied. This also applies to its digital-reading convention. A quoted tolerance or question instruction takes precedence.</p><p><strong>Repeated readings.</strong> Use the mean and half of the highest minus the lowest reading. When all repeats agree, the instrument still limits the result. The specification appendix also discusses the furthest reading from the mean as an alternative estimate.</p><p><strong>Relative and percentage.</strong> Divide the absolute uncertainty by the magnitude of the estimate. The fraction has no units. Multiply by 100 for percent. At a zero estimate, report the absolute uncertainty.</p></article>'+
+    '<article class="panel pad stack"><h2>Talk about data quality</h2><p><strong>Accuracy</strong> is closeness to an accepted value. <strong>Precision</strong> is related to the closeness of repeated results. A set of results can be precise and still be shifted by a zero error.</p><p><strong>Repeatability</strong> uses the same method and conditions. <strong>Reproducibility</strong> compares results under changes such as a different person, instrument or method.</p><p><strong>Random and systematic effects.</strong> Repeats help estimate scatter. Correct a known signed zero error. Compare with a standard or change the method to investigate a consistent bias.</p></article></div>'+
+    '<details class="panel resource"><summary>Reporting conventions and extension</summary><p>Quote an uncertainty to one or two significant figures where suitable. Round the final result to a consistent place and keep guard digits during calculations. Halving a diameter halves its absolute uncertainty while leaving its relative uncertainty unchanged.</p><p>Unit 3 specifies single-reading and repeat uncertainty and does not expect compounding percentage uncertainties. As an extension for independent inputs, worst-case absolute uncertainties add for sums and differences. Relative uncertainties add for products and quotients, and scale by the magnitude of an exponent for powers. Pearson does not normally expect error bars on WPH13 graphs unless requested.</p></details>';
+  $('#unc-mode').addEventListener('change',event=>{uncMode=event.target.value;renderUncertainty();$('#unc-mode').focus();});
+  $('#unc-form').addEventListener('submit',event=>{event.preventDefault();showUncertainty();});
+  showUncertainty();
+}
+function showUncertainty(){
+  const unit=$('#unc-unit').value.trim();
+  const parts=uncMode==='repeat'?$('#unc-repeats').value.split(',').map(t=>t.trim()):[];
+  const args={
+    value:$('#unc-value')?inputNumber('#unc-value'):0,
+    res:$('#unc-resolution')?inputNumber('#unc-resolution'):1,
+    values:parts.map(t=>t===''?NaN:Number(t)),
+    a:$('#unc-a')?inputNumber('#unc-a'):0,
+    b:$('#unc-b')?inputNumber('#unc-b'):0,
+    delta:$('#unc-delta')?inputNumber('#unc-delta'):0,
+    reference:$('#unc-ref')?inputNumber('#unc-ref'):undefined,
+    percent:$('#unc-delta-type')?.value==='percent'
+  };
+  const showError=message=>{
+    $('#unc-input-status').textContent=message;$('#unc-result').textContent='';$('#unc-compare').textContent='';
+    uncertaintyState=null;paintUncertainty();
+  };
+  if(!Number.isFinite(args.value)||!Number.isFinite(args.a)||!Number.isFinite(args.b)||!Number.isFinite(args.delta)||args.delta<0||!Number.isFinite(args.res)||args.res<=0||args.reference!==undefined&&!Number.isFinite(args.reference)||uncMode==='repeat'&&(parts.length<2||parts.length>1000||args.values.some(x=>!Number.isFinite(x)))){
+    showError('Enter valid numbers, a positive instrument resolution and at least two comma-separated values for a repeat set.');return;
+  }
+  const result=calcUncertainty(uncMode,args), {value,delta,working,reference}=result, low=value-delta,high=value+delta;
+  if(![value,delta,low,high].every(Number.isFinite)){showError('Use smaller values to calculate a finite measurement interval.');return;}
+  const safe=escapeHTML(unit);
+  const relative=value!==0?delta/Math.abs(value):NaN;
+  const relativeText=Number.isFinite(relative)?fmt(relative):'Undefined';
+  const percentText=Number.isFinite(relative*100)?fmt(relative*100)+'%':'Undefined';
+  $('#unc-input-status').textContent='';
+  $('#unc-result').innerHTML='<p><strong>'+(uncMode==='repeat'?'Mean':'Estimate')+' = '+fmt(value)+' '+safe+'</strong></p><p>'+working+' '+safe+'</p>'+
+    '<div class="value-grid"><div><span>Absolute</span><strong>±'+fmt(delta)+' '+safe+'</strong></div><div><span>Relative</span><strong>'+relativeText+'</strong></div><div><span>Percentage</span><strong>'+percentText+'</strong></div></div>'+
+    '<p class="muted">'+(value===0?'A zero estimate has no defined relative percentage.':fmt(delta)+' ÷ |'+fmt(value)+'| = '+relativeText+'. Multiply by 100 for the percentage.')+'</p>';
+  let comparison='Interval: '+fmt(low)+' to '+fmt(high)+' '+unit+'.';
+  if(Number.isFinite(reference)){
+    comparison+=' The accepted value '+(reference>=low-1e-12&&reference<=high+1e-12?'falls inside the interval.':'falls outside the interval.');
+    if(reference!==0)comparison+=' Percentage difference from the accepted value: '+fmt(100*Math.abs(value-reference)/Math.abs(reference))+'%.';
+  }
+  $('#unc-compare').textContent=comparison;
+  uncertaintyState={...result,low,high,unit};paintUncertainty();
+}
+function paintUncertainty(){
+  const view=canvasContext($('#unc-canvas'));if(!view)return;
+  const {ctx,w,h}=view;
+  if(!uncertaintyState)return;
+  const {value,low,high,unit,reference,values=[]}=uncertaintyState;
+  const lo=Math.min(low,...values,reference??low), hi=Math.max(high,...values,reference??high), span=hi-lo||1;
+  const min=lo-.18*span,max=hi+.18*span;
+  const X=x=>12+(w-24)*(x-min)/(max-min),y=h/2;
+  ctx.fillStyle='#def3e7';ctx.fillRect(X(low),y-12,Math.max(2,X(high)-X(low)),24);
+  stroke(ctx,[[12,y],[w-12,y]],'#31916d',1.4);
+  const centres=[value,low,high], labels=['Estimate','Lower bound','Upper bound'];
+  centres.forEach((v,i)=>{
+    if(i&&low===high)return;
+    const x=X(v);stroke(ctx,[[x,y-14],[x,y+14]],'#176348',2);
+    const fitted=clamp(x,49,w-49);
+    label(ctx,labels[i],fitted,i===0?y-23:y+30,'#214f3c','center',11);
+    if(i)label(ctx,fmt(v),fitted,y+45,'#214f3c','center',11);
+  });
+  if(Number.isFinite(reference)){
+    circle(ctx,X(reference),y+5,4,'#96550c');
+    label(ctx,'Accepted value',clamp(X(reference),53,w-53),y+68,'#814409','center',11);
+  }
+  if(values.length){values.forEach(v=>circle(ctx,X(v),y-7,3,'#3d7765'));}
+  $('#unc-canvas').setAttribute('aria-label','Measurement interval '+fmt(low)+' to '+fmt(high)+' '+unit+', centred on '+fmt(value)+'.');
+}
+
+let practiceMode='quiz',qIndex=0,score=0,chosen=null,writtenIndex=0;
+const writtenAnswers=new Map();
+function renderPractice(){
+  const tabs='<div class="tabs" aria-label="Practice type"><button type="button" class="button secondary" data-practice="quiz" aria-pressed="'+(practiceMode==='quiz')+'">Quick questions</button><button type="button" class="button secondary" data-practice="written" aria-pressed="'+(practiceMode==='written')+'">Written scenarios</button></div>';
+  const notes='<aside class="panel pad stack"><h2>Before you answer</h2>'+list(['Identify the quantity the question asks you to measure, calculate or explain.','Name the instrument and the physical action. Link each precaution to the source of error or risk.','For calculations, show the equation and substitution with consistent units.','In evaluation, cite a trend, uncertainty, scatter or intercept to support your conclusion.'])+'</aside>';
+  let body='';
+  if(practiceMode==='written'){
+    const [title,prompt,answer]=written[writtenIndex];
+    body='<section class="panel pad stack"><label class="field"><span>Scenario</span><select id="written-case">'+options(written.map(([name],index)=>[String(index),name]),String(writtenIndex))+'</select></label><h2>'+title+'</h2><p>'+prompt+'</p><label class="field"><span>Your response</span><textarea class="written-box" id="written-answer" placeholder="Write a method or a short evaluation…">'+escapeHTML(writtenAnswers.get(writtenIndex)||'')+'</textarea></label><details><summary>Show model points</summary>'+list(answer)+'</details></section>';
+  }else if(!questions[qIndex]){
+    body='<section class="panel pad stack"><h2 id="quiz-heading" tabindex="-1">Practice complete</h2><p>You answered <strong>'+score+' of '+questions.length+'</strong> correctly.</p><button type="button" class="button primary" id="quiz-restart">Try again</button></section>';
+  }else{
+    const [category,prompt,answers,correct,explanation]=questions[qIndex];
+    body='<section class="panel pad"><div class="quiz-top"><span>Question '+(qIndex+1)+' of '+questions.length+' · '+category+'</span><span>Score '+score+'</span></div>'+
+      '<progress aria-label="Questions answered" max="'+questions.length+'" value="'+(qIndex+Number(chosen!==null))+'"></progress><h2 id="quiz-heading" tabindex="-1">'+prompt+'</h2><div class="answers">'+
+      answers.map((answer,i)=>'<button type="button" class="answer '+(chosen===null?'':i===correct?'correct':i===chosen?'incorrect':'')+'" data-answer="'+i+'" '+(chosen!==null?'disabled':'')+'>'+answer+'</button>').join('')+'</div>'+
+      (chosen===null?'':'<p id="quiz-feedback" class="feedback '+(chosen===correct?'':'wrong')+'" role="status" tabindex="-1"><strong>'+(chosen===correct?'Correct.':'Answer: '+answers[correct]+'.')+'</strong> '+explanation+'</p><div class="quiz-actions" style="margin-top:10px"><button type="button" class="button primary" id="quiz-next">'+(qIndex+1===questions.length?'See results':'Next question')+'</button></div>')+'</section>';
+  }
+  $('#practice-view').innerHTML=tabs+'<div class="exam-layout">'+body+notes+'</div>';
+  if(practiceMode==='written'){
+    $('#written-case').addEventListener('change',event=>{writtenIndex=Number(event.target.value);renderPractice();$('#written-case').focus();});
+    $('#written-answer').addEventListener('input',event=>writtenAnswers.set(writtenIndex,event.target.value));
+  }
+}
+$('#practice-view').addEventListener('click',event=>{
+  const button=event.target.closest('button');if(!button)return;
+  if(button.dataset.practice){practiceMode=button.dataset.practice;renderPractice();$('[data-practice="'+practiceMode+'"]').focus();}
+  if(button.dataset.answer!==undefined&&chosen===null){
+    chosen=Number(button.dataset.answer);if(chosen===questions[qIndex][3])score++;
+    renderPractice();$('#quiz-feedback').focus();
+  }
+  if(button.id==='quiz-next'||button.id==='quiz-restart'){
+    if(button.id==='quiz-restart'){qIndex=0;score=0;}else qIndex++;
+    chosen=null;renderPractice();$('#quiz-heading').focus();
+  }
+});
+
+function paintVisible(){
+  if(activePage==='overview')heroPlot();
+  if(activePage==='practicals')drawExperiment();
+  if(activePage==='instruments')drawInstrument();
+  if(activePage==='graphs')paintGraph();
+  if(activePage==='uncertainty')paintUncertainty();
+}
+window.addEventListener('hashchange',route);
+window.addEventListener('resize',paintVisible);
+renderExperiment();renderInstrument();renderGraph();renderUncertainty();renderPractice();route();
+</script>
+</body>
+</html>
